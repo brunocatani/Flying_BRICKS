@@ -1,0 +1,13 @@
+# Flying BRICKS patch for DesBrowningHi-Power-ANewVegasClassic.esp. It applies only when that plugin is loaded.
+# The file is named after the plugin. Flying BRICKS reads it after RobCo Patcher, so these rows win.
+# To change a row, edit it, or put a file of the same name in a mod that loads later. No rebuild is needed.
+#
+# [[weapon]]
+id = "000800"
+caliber = "9x19"
+name = "Browning Hi-Power"
+
+[[weapon]]
+id = "00096E"
+caliber = "9x19"
+name = "Maria (Liz)"

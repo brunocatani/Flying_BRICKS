@@ -17,3 +17,8 @@ name = "WPNMK16"
 id = "014A1A"
 caliber = "300blk"
 name = "WPNSCARSC"
+
+[[weapon]]
+id = "000982"
+caliber = "300blk"
+name = "WPNSCARSC"

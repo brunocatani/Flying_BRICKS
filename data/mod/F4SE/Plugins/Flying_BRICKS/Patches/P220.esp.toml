@@ -18,7 +18,17 @@ id = "003DF2"
 ammo = "Fallout4.esm|01F66A"
 name = "P220Uniq"
 
+[[weapon]]
+id = "000864"
+ammo = "Fallout4.esm|01F66A"
+name = "P220Uniq"
+
 [[part]]
 id = "0017CF"
+ammo = "Fallout4.esm|04CE87"
+name = "mod_P220_AmmoConversion_38"
+
+[[part]]
+id = "00089B"
 ammo = "Fallout4.esm|04CE87"
 name = "mod_P220_AmmoConversion_38"

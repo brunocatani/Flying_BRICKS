@@ -13,6 +13,11 @@ id = "005457"
 caliber = "hk46x30mm"
 name = "4.6x30 Round"
 
+[[round]]
+id = "000839"
+caliber = "hk46x30mm"
+name = "4.6x30 Round"
+
 [[weapon]]
 id = "00174B"
 caliber = "hk46x30mm"
@@ -20,6 +25,16 @@ name = "WPNHuK_MP7"
 
 [[weapon]]
 id = "00BF31"
+caliber = "hk46x30mm"
+name = "WPNHuK_MP7DesertWarrior"
+
+[[weapon]]
+id = "000837"
+caliber = "hk46x30mm"
+name = "WPNHuK_MP7"
+
+[[weapon]]
+id = "000838"
 caliber = "hk46x30mm"
 name = "WPNHuK_MP7DesertWarrior"
 
@@ -37,3 +52,18 @@ name = "mod_HuK_MP7_Ammo_45mm"
 id = "006B40"
 ammo = "Fallout4.esm|04CE87"
 name = "mod_HuK_MP7_Ammo_38mm"
+
+[[part]]
+id = "0008BD"
+ammo = "Fallout4.esm|04CE87"
+name = "mod_HuK_MP7_Ammo_38mm"
+
+[[part]]
+id = "0008BE"
+ammo = "Fallout4.esm|01F66A"
+name = "mod_HuK_MP7_Ammo_45mm"
+
+[[part]]
+id = "0008BF"
+ammo = "Fallout4.esm|01F276"
+name = "mod_HuK_MP7_Ammo_10mm"

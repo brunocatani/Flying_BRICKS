@@ -193,3 +193,9 @@ id = "000079"
 from = "Sidearms of the Wasteland.esp|0026E2"
 to = "Sidearms of the Wasteland.esp|0026E4"
 name = "Samurai's Edge spawns on 9x19, not 10mm"
+
+[[default]]
+id = "000079"
+from = "Sidearms of the Wasteland.esp|000A4C"
+to = "Sidearms of the Wasteland.esp|000A4E"
+name = "Samurai's Edge spawns on 9x19, not 10mm"

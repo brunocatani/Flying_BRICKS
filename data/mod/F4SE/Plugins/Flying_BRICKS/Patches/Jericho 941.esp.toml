@@ -22,3 +22,13 @@ name = "mod_Jericho_Barrel_10mmAmmo"
 id = "006AF2"
 ammo = "Fallout4.esm|01F66A"
 name = "mod_Jericho_Barrel_45Ammo"
+
+[[part]]
+id = "000867"
+ammo = "Fallout4.esm|01F276"
+name = "mod_Jericho_Barrel_10mmAmmo"
+
+[[part]]
+id = "000868"
+ammo = "Fallout4.esm|01F66A"
+name = "mod_Jericho_Barrel_45Ammo"

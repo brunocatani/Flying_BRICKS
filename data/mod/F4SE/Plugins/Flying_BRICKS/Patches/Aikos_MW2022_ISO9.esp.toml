@@ -17,3 +17,13 @@ name = "WPNISO9"
 id = "0070F3"
 caliber = "9x19"
 name = "WPNReckoner"
+
+[[weapon]]
+id = "0008C7"
+caliber = "9x19"
+name = "WPNISO9"
+
+[[weapon]]
+id = "0008C8"
+caliber = "9x19"
+name = "WPNReckoner"

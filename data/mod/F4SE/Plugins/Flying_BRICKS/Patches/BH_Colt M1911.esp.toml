@@ -18,6 +18,16 @@ id = "00007C"
 ammo = "Fallout4.esm|01F66A"
 name = "WPNBHM1911York"
 
+[[weapon]]
+id = "000816"
+caliber = "45acp"
+name = "WPNBHM1911"
+
+[[weapon]]
+id = "000818"
+ammo = "Fallout4.esm|01F66A"
+name = "WPNBHM1911York"
+
 [[part]]
 id = "000015"
 ammo = "Fallout4.esm|01F66A"
@@ -25,5 +35,15 @@ name = "mod_BHM1911_AmmoConversion_45"
 
 [[part]]
 id = "000016"
+ammo = "Fallout4.esm|01F276"
+name = "mod_BHM1911_AmmoConversion_10"
+
+[[part]]
+id = "000850"
+ammo = "Fallout4.esm|01F66A"
+name = "mod_BHM1911_AmmoConversion_45"
+
+[[part]]
+id = "000851"
 ammo = "Fallout4.esm|01F276"
 name = "mod_BHM1911_AmmoConversion_10"

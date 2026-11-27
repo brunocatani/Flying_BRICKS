@@ -12,3 +12,8 @@
 id = "006304"
 caliber = "408cheytec"
 name = "WPNBO6_Hugo"
+
+[[weapon]]
+id = "00088A"
+caliber = "408cheytec"
+name = "WPNBO6_Hugo"

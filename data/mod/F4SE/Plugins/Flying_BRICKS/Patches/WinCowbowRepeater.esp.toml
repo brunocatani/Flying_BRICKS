@@ -18,6 +18,16 @@ id = "019DB7"
 caliber = "4440"
 name = ".44-40 Caliber"
 
+[[round]]
+id = "00083B"
+caliber = "4440"
+name = ".44-40 Caliber"
+
+[[round]]
+id = "00083C"
+caliber = "357mag"
+name = ".357 Mag Round"
+
 [[weapon]]
 id = "004B83"
 caliber = "4440"
@@ -27,6 +37,16 @@ name = "CowboyRepeater_Winchester"
 id = "011699"
 ammo = "DLCCoast.esm|02C8B1"
 name = "LaLongue_Carabine_Winchester"
+
+[[weapon]]
+id = "000839"
+ammo = "DLCCoast.esm|02C8B1"
+name = "LaLongue_Carabine_Winchester"
+
+[[weapon]]
+id = "00083A"
+caliber = "4440"
+name = "CowboyRepeater_Winchester"
 
 [[part]]
 id = "015A29"
@@ -45,5 +65,25 @@ name = "mod_CowboyRepeater_Winchester_AmmoType_4570"
 
 [[part]]
 id = "019DBB"
+ammo = "Fallout4.esm|04CE87"
+name = "mod_CowboyRepeater_Winchester_AmmoType_38"
+
+[[part]]
+id = "000895"
+ammo = "DLCCoast.esm|02C8B1"
+name = "mod_CowboyRepeater_Winchester_AmmoType_4570"
+
+[[part]]
+id = "000898"
+caliber = "4440"
+name = "mod_CowboyRepeater_Winchester_AmmoType_4440"
+
+[[part]]
+id = "00089E"
+caliber = "357mag"
+name = "mod_CowboyRepeater_Winchester_AmmoType_357"
+
+[[part]]
+id = "0008A4"
 ammo = "Fallout4.esm|04CE87"
 name = "mod_CowboyRepeater_Winchester_AmmoType_38"

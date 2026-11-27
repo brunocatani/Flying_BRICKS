@@ -67,3 +67,58 @@ name = "WPNMWIIGolf17_TrueStripes"
 id = "008D09"
 caliber = "9x19"
 name = "WPNMWIIGolf17_MutedMoments"
+
+[[weapon]]
+id = "000852"
+caliber = "9x19"
+name = "WPNMWIIGolf17_SteelFire"
+
+[[weapon]]
+id = "000853"
+caliber = "9x19"
+name = "WPNMWIIGolf17_Downforce"
+
+[[weapon]]
+id = "000854"
+caliber = "9x19"
+name = "WPNMWIIGolf17_Damysus"
+
+[[weapon]]
+id = "000855"
+caliber = "9x19"
+name = "WPNMWIIGolf17_TacticalMatch"
+
+[[weapon]]
+id = "000856"
+caliber = "9x19"
+name = "WPNMWIIGolf17_TheKnack"
+
+[[weapon]]
+id = "000857"
+caliber = "9x19"
+name = "WPNMWIIGolf17_SilentRaid"
+
+[[weapon]]
+id = "000858"
+caliber = "9x19"
+name = "WPNMWIIGolf17_Barbed"
+
+[[weapon]]
+id = "000859"
+caliber = "9x19"
+name = "WPNMWIIGolf17_Maniples"
+
+[[weapon]]
+id = "00085A"
+caliber = "9x19"
+name = "WPNMWIIGolf17_NoIdentity"
+
+[[weapon]]
+id = "00085B"
+caliber = "9x19"
+name = "WPNMWIIGolf17_TrueStripes"
+
+[[weapon]]
+id = "00085C"
+caliber = "9x19"
+name = "WPNMWIIGolf17_MutedMoments"

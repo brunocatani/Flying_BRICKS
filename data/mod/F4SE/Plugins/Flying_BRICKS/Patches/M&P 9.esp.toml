@@ -12,3 +12,8 @@
 id = "008A3C"
 caliber = "9x19"
 name = "WPNM&P9"
+
+[[weapon]]
+id = "00080A"
+caliber = "9x19"
+name = "WPNM&P9"

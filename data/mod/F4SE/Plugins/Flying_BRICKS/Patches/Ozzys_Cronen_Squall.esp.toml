@@ -48,6 +48,46 @@ id = "006ED8"
 caliber = "277sig"
 name = "6.8mm Wrath Incendiary"
 
+[[round]]
+id = "0008A8"
+caliber = "277sig"
+name = "6.8mm Wrath"
+
+[[round]]
+id = "0008A9"
+caliber = "277sig"
+name = "6.8mm Wrath Armor Piercing"
+
+[[round]]
+id = "0008AA"
+caliber = "277sig"
+name = "6.8mm Wrath Composite"
+
+[[round]]
+id = "0008AB"
+caliber = "277sig"
+name = "6.8mm Wrath Frangible"
+
+[[round]]
+id = "0008AC"
+caliber = "277sig"
+name = "6.8mm Wrath Hollowpoint"
+
+[[round]]
+id = "0008AD"
+caliber = "277sig"
+name = "6.8mm Wrath High Velocity"
+
+[[round]]
+id = "0008AE"
+caliber = "277sig"
+name = "6.8mm Wrath Overpressured +P"
+
+[[round]]
+id = "0008AF"
+caliber = "277sig"
+name = "6.8mm Wrath Incendiary"
+
 [[weapon]]
 id = "000F9D"
 caliber = "277sig"
@@ -90,5 +130,45 @@ name = "mod_Squall_AmmoType_OP"
 
 [[part]]
 id = "006ED9"
+caliber = "277sig"
+name = "mod_Squall_AmmoType_IN"
+
+[[part]]
+id = "0009D7"
+caliber = "277sig"
+name = "mod_Squall_AmmoType_Standard"
+
+[[part]]
+id = "0009D8"
+caliber = "277sig"
+name = "mod_Squall_AmmoType_AP"
+
+[[part]]
+id = "0009D9"
+caliber = "277sig"
+name = "mod_Squall_AmmoType_CP"
+
+[[part]]
+id = "0009DA"
+caliber = "277sig"
+name = "mod_Squall_AmmoType_FR"
+
+[[part]]
+id = "0009DB"
+caliber = "277sig"
+name = "mod_Squall_AmmoType_HP"
+
+[[part]]
+id = "0009DC"
+caliber = "277sig"
+name = "mod_Squall_AmmoType_HV"
+
+[[part]]
+id = "0009DD"
+caliber = "277sig"
+name = "mod_Squall_AmmoType_OP"
+
+[[part]]
+id = "000A56"
 caliber = "277sig"
 name = "mod_Squall_AmmoType_IN"

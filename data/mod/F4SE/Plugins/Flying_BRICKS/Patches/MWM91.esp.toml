@@ -61,3 +61,33 @@ caliber = "762x51"
 [[weapon]]
 id = "000179"
 caliber = "762x51"
+
+[[weapon]]
+id = "000879"
+caliber = "762x51"
+name = "WPNMWM91"
+
+[[weapon]]
+id = "00087A"
+caliber = "762x51"
+name = "WPNBurningFuse"
+
+[[weapon]]
+id = "00087B"
+caliber = "762x51"
+name = "WPNHazard"
+
+[[weapon]]
+id = "00087C"
+caliber = "762x51"
+name = "WPNFoxglove"
+
+[[weapon]]
+id = "00087D"
+caliber = "762x51"
+name = "WPNRiverStyx"
+
+[[weapon]]
+id = "00087E"
+caliber = "762x51"
+name = "WPNSawBlade"

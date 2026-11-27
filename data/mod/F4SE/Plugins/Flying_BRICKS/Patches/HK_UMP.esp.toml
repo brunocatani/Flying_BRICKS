@@ -32,3 +32,23 @@ name = "mod_HuK_UMP_Mag_40MM"
 id = "006B8F"
 ammo = "Fallout4.esm|01F276"
 name = "mod_HuK_UMP_Mag_40MMQuick"
+
+[[part]]
+id = "000882"
+caliber = "9x19"
+name = "mod_HuK_UMP_Mag_9MMQuick"
+
+[[part]]
+id = "000884"
+caliber = "9x19"
+name = "mod_HuK_UMP_Mag_9MM"
+
+[[part]]
+id = "00088D"
+ammo = "Fallout4.esm|01F276"
+name = "mod_HuK_UMP_Mag_40MM"
+
+[[part]]
+id = "00088F"
+ammo = "Fallout4.esm|01F276"
+name = "mod_HuK_UMP_Mag_40MMQuick"

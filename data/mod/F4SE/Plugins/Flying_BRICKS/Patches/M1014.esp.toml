@@ -38,8 +38,43 @@ id = "00BF44"
 caliber = "28ga"
 name = "28 Gauge"
 
+[[round]]
+id = "00084B"
+caliber = "12ga"
+name = "Slug"
+
+[[round]]
+id = "00084D"
+caliber = "12ga"
+name = "Incendiary"
+
+[[round]]
+id = "00084E"
+caliber = "20ga"
+name = "20 Gauge"
+
+[[round]]
+id = "00084F"
+caliber = "16gaugevintage"
+name = "16 Gauge"
+
+[[round]]
+id = "000850"
+caliber = "12ga"
+name = "12 Gauge"
+
+[[round]]
+id = "000851"
+caliber = "28ga"
+name = "28 Gauge"
+
 [[weapon]]
 id = "006337"
+ammo = "Fallout4.esm|01F673"
+name = "M1014"
+
+[[weapon]]
+id = "000849"
 ammo = "Fallout4.esm|01F673"
 name = "M1014"
 
@@ -77,3 +112,38 @@ name = "mod_M1014_Ammo_20G"
 id = "00BF34"
 caliber = "28ga"
 name = "mod_M1014_Ammo_28G"
+
+[[part]]
+id = "0008A8"
+ammo = "Fallout4.esm|01F673"
+name = "mod_M1014_Ammo_Shell"
+
+[[part]]
+id = "0008CA"
+caliber = "12ga"
+name = "mod_M1014_Ammo_12G"
+
+[[part]]
+id = "0008CB"
+caliber = "16gaugevintage"
+name = "mod_M1014_Ammo_16G"
+
+[[part]]
+id = "0008CC"
+caliber = "20ga"
+name = "mod_M1014_Ammo_20G"
+
+[[part]]
+id = "0008CD"
+caliber = "28ga"
+name = "mod_M1014_Ammo_28G"
+
+[[part]]
+id = "0008DE"
+caliber = "12ga"
+name = "mod_M1014_Ammo_Slug"
+
+[[part]]
+id = "0008E0"
+caliber = "12ga"
+name = "mod_M1014_Ammo_Incendiary"

@@ -112,3 +112,103 @@ name = "[AmmoCaliber] 7.62x25mm Tokarev Round"
 id = "003BD5"
 caliber = "277sig"
 name = "[AmmoCaliber] .277 Sig Fury Round"
+
+[[round]]
+id = "000801"
+caliber = "8x57"
+name = "[AmmoCaliber] 8x57mm Round"
+
+[[round]]
+id = "000802"
+caliber = "300wm"
+name = "[AmmoCaliber] .300 Winchester Magnum Round"
+
+[[round]]
+id = "000803"
+caliber = "303"
+name = "[AmmoCaliber] .303 British Round"
+
+[[round]]
+id = "000804"
+caliber = "762x54r"
+name = "[AmmoCaliber] 7.62x54mmR Round"
+
+[[round]]
+id = "000805"
+caliber = "9x18"
+name = "[AmmoCaliber] 9x18 Makarov Round"
+
+[[round]]
+id = "000806"
+caliber = "9x39"
+name = "[AmmoCaliber] 9x39mm SP-5 Round"
+
+[[round]]
+id = "000807"
+caliber = "40sw"
+name = "[AmmoCaliber] .40 Smith & Wesson Round"
+
+[[round]]
+id = "000808"
+caliber = "300blk"
+name = "[AmmoCaliber] .300 AAC Blackout Round"
+
+[[round]]
+id = "000809"
+caliber = "338lm"
+name = "[AmmoCaliber] .338 Lapua Magnum Round"
+
+[[round]]
+id = "00080A"
+caliber = "223"
+name = "[AmmoCaliber] .223 Remington Round"
+
+[[round]]
+id = "00080B"
+caliber = "50ae"
+name = "[AmmoCaliber] .50 Action Express Round"
+
+[[round]]
+id = "00080C"
+caliber = "545x39"
+name = "[AmmoCaliber] 5.45x39mm Round"
+
+[[round]]
+id = "00080D"
+caliber = "68spc"
+name = "[AmmoCaliber] 6.8mm Remington SPC"
+
+[[round]]
+id = "00080E"
+caliber = "28ga"
+name = "[AmmoCaliber] 28-Gauge Shotgun Shell"
+
+[[round]]
+id = "00080F"
+caliber = "50beowulf"
+name = "[AmmoCaliber] .50 Beowulf"
+
+[[round]]
+id = "000810"
+caliber = "458socom"
+name = "[AmmoCaliber] .458 SOCOM"
+
+[[round]]
+id = "000811"
+caliber = "3006"
+name = "[AmmoCaliber] .30-06 Springfield"
+
+[[round]]
+id = "000812"
+caliber = "22lr"
+name = "[AmmoCaliber] .22 Long Rifle"
+
+[[round]]
+id = "000813"
+caliber = "762x25"
+name = "[AmmoCaliber] 7.62x25mm Tokarev Round"
+
+[[round]]
+id = "000814"
+caliber = "277sig"
+name = "[AmmoCaliber] .277 Sig Fury Round"

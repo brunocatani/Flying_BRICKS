@@ -23,7 +23,22 @@ id = "003662"
 caliber = "762x54r"
 name = "SV-98_Unique_Prizrak"
 
+[[weapon]]
+id = "000843"
+caliber = "762x54r"
+name = "SV-98_Unique_Prizrak"
+
+[[weapon]]
+id = "000844"
+caliber = "762x54r"
+name = "SV-98_Unique_Snaiperskaya"
+
 [[part]]
 id = "003649"
+ammo = "Fallout4.esm|01F279"
+name = "mod_SV-98_Mag_10_HighCaliber"
+
+[[part]]
+id = "0008AD"
 ammo = "Fallout4.esm|01F279"
 name = "mod_SV-98_Mag_10_HighCaliber"

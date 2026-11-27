@@ -25,3 +25,13 @@ caliber = "762x25"
 [[weapon]]
 id = "000902"
 caliber = "762x25"
+
+[[weapon]]
+id = "00082A"
+caliber = "762x25"
+name = "00DakHandMadeAssaultSMG"
+
+[[weapon]]
+id = "00082B"
+caliber = "762x25"
+name = "00DakHandMadeAssaultSMGUnique"

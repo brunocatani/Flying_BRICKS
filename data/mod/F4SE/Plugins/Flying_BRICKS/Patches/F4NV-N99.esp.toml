@@ -13,6 +13,11 @@ id = "001736"
 ammo = "Fallout4.esm|01F276"
 name = "TF10mm"
 
+[[weapon]]
+id = "00081C"
+ammo = "Fallout4.esm|01F276"
+name = "TF10mm"
+
 [[part]]
 id = "00B710"
 ammo = "Fallout4.esm|01F66A"
@@ -22,3 +27,13 @@ name = "mod_TF10mm_Caliber_45"
 id = "00B714"
 ammo = "Fallout4.esm|01F276"
 name = "mod_TF10mm_Caliber_10mm"
+
+[[part]]
+id = "00083D"
+ammo = "Fallout4.esm|01F276"
+name = "mod_TF10mm_Caliber_10mm"
+
+[[part]]
+id = "000841"
+ammo = "Fallout4.esm|01F66A"
+name = "mod_TF10mm_Caliber_45"

@@ -12,3 +12,8 @@
 id = "006304"
 caliber = "50ae"
 name = "WPNMWEagle"
+
+[[weapon]]
+id = "000871"
+caliber = "50ae"
+name = "WPNMWEagle"

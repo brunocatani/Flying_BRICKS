@@ -13,6 +13,11 @@ id = "0027A4"
 caliber = "45acp"
 name = ".45 ACP AP"
 
+[[round]]
+id = "000839"
+caliber = "45acp"
+name = ".45 ACP AP"
+
 [[weapon]]
 id = "000800"
 ammo = "Fallout4.esm|01F66A"
@@ -23,7 +28,17 @@ id = "001FCF"
 ammo = "Fallout4.esm|01F66A"
 name = "WPNMK23_Phase1"
 
+[[weapon]]
+id = "000838"
+ammo = "Fallout4.esm|01F66A"
+name = "WPNMK23_Phase1"
+
 [[part]]
 id = "002796"
+caliber = "45acp"
+name = "mod_MK23_Ammo_AP"
+
+[[part]]
+id = "0008A1"
 caliber = "45acp"
 name = "mod_MK23_Ammo_AP"

@@ -38,6 +38,26 @@ id = "237941"
 ammo = "Fallout4.esm|04CE87"
 name = "AVMagnum"
 
+[[weapon]]
+id = "0008B6"
+ammo = "Fallout4.esm|01F66A"
+name = "AVMG"
+
+[[weapon]]
+id = "0008B8"
+ammo = "Fallout4.esm|04CE87"
+name = "AVCarabin"
+
+[[weapon]]
+id = "0008B9"
+ammo = "Fallout4.esm|01F66B"
+name = "AVBolt"
+
+[[weapon]]
+id = "0008BA"
+ammo = "Fallout4.esm|01F66C"
+name = "SMMinigun"
+
 [[part]]
 id = "0054D0"
 ammo = "Fallout4.esm|04CE87"
@@ -102,3 +122,68 @@ name = "mod_AVMagnum_Receiver_v45"
 id = "23795E"
 ammo = "Fallout4.esm|09221C"
 name = "mod_AVMagnum_Receiver_v44_MoreDamage"
+
+[[part]]
+id = "00096A"
+ammo = "Fallout4.esm|09221C"
+name = "mod_AVCarabin_Receiver_Automatic1_and_MoreDamage4_44_AmmoConversion"
+
+[[part]]
+id = "00096B"
+ammo = "Fallout4.esm|01F66A"
+name = "mod_AVCarabin_Receiver_Automatic1_and_MoreDamage3_45_AmmoConversion"
+
+[[part]]
+id = "00096C"
+ammo = "Fallout4.esm|09221C"
+name = "mod_AVCarabin_Receiver_MoreDamage4_AmmoConversion"
+
+[[part]]
+id = "000974"
+ammo = "Fallout4.esm|01F278"
+name = "mod_AVMG_Receiver_Marksman556"
+
+[[part]]
+id = "00097B"
+ammo = "Fallout4.esm|01F66B"
+name = "mod_AVMG_Receiver_Marksman"
+
+[[part]]
+id = "00099D"
+ammo = "Fallout4.esm|01F66A"
+name = "mod_AVCarabin_Receiver_MoreDamage3_AmmoConversion"
+
+[[part]]
+id = "0009B4"
+ammo = "Fallout4.esm|04CE87"
+name = "mod_AVBolt_Receiver_AmmoConversion"
+
+[[part]]
+id = "0009B7"
+ammo = "Fallout4.esm|09221C"
+name = "mod_AVMagnum_Receiver_v44"
+
+[[part]]
+id = "0009BA"
+ammo = "Fallout4.esm|01F66A"
+name = "mod_AVMagnum_Receiver_v45"
+
+[[part]]
+id = "0009BB"
+ammo = "Fallout4.esm|09221C"
+name = "mod_AVMagnum_Receiver_v44_MoreDamage"
+
+[[part]]
+id = "0009CB"
+ammo = "Fallout4.esm|01F278"
+name = "mod_AVMG_Receiver_Automatic1"
+
+[[part]]
+id = "0009CC"
+ammo = "Fallout4.esm|01F66B"
+name = "mod_AVMG_Receiver_Automatic1_and_MoreDamage2"
+
+[[part]]
+id = "000A08"
+ammo = "Fallout4.esm|01F279"
+name = "mod_AVBolt_Receiver_MoreDamage3_AmmoConversion"

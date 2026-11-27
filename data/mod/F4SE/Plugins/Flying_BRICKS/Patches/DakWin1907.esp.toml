@@ -27,3 +27,18 @@ name = "00Dak1907Unique2"
 id = "013513"
 caliber = "357mag"
 name = "00Dak1907Unique3"
+
+[[weapon]]
+id = "000835"
+caliber = "357mag"
+name = "00Dak1907Unique3"
+
+[[weapon]]
+id = "000836"
+caliber = "357mag"
+name = "00Dak1907Unique1"
+
+[[weapon]]
+id = "000837"
+caliber = "357mag"
+name = "00Dak1907Unique2"

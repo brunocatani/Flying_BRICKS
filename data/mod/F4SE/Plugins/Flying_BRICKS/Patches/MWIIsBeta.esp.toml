@@ -13,7 +13,17 @@ id = "00C5D4"
 caliber = "4570"
 name = ".45-70 Government"
 
+[[round]]
+id = "000835"
+caliber = "4570"
+name = ".45-70 Government"
+
 [[weapon]]
 id = "006304"
+caliber = "4570"
+name = "WPNMWIIsBeta"
+
+[[weapon]]
+id = "000834"
 caliber = "4570"
 name = "WPNMWIIsBeta"

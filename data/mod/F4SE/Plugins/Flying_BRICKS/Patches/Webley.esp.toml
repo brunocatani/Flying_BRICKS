@@ -17,3 +17,8 @@ name = "000Webley"
 id = "004516"
 caliber = "455"
 name = "000WebleyNickValentine"
+
+[[weapon]]
+id = "000817"
+caliber = "455"
+name = "000WebleyNickValentine"

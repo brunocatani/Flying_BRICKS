@@ -18,6 +18,16 @@ id = "006B3E"
 ammo = "Fallout4.esm|01F278"
 name = "wm_cak_Regulator"
 
+[[weapon]]
+id = "000825"
+ammo = "Fallout4.esm|01F278"
+name = "wm_cak_Regulator"
+
+[[weapon]]
+id = "000826"
+ammo = "Fallout4.esm|01F278"
+name = "wm_ChineseAssaultRifle"
+
 [[part]]
 id = "00176C"
 ammo = "Fallout4.esm|01F66C"
@@ -30,5 +40,20 @@ name = "wm_mod_cak_receiver_semi_308"
 
 [[part]]
 id = "004CD3"
+ammo = "Fallout4.esm|01F66B"
+name = "wm_mod_cak_receiver_auto_308"
+
+[[part]]
+id = "000858"
+ammo = "Fallout4.esm|01F66C"
+name = "wm_mod_cak_receiver_auto_5mm"
+
+[[part]]
+id = "000862"
+ammo = "Fallout4.esm|01F66B"
+name = "wm_mod_cak_receiver_semi_308"
+
+[[part]]
+id = "00087A"
 ammo = "Fallout4.esm|01F66B"
 name = "wm_mod_cak_receiver_auto_308"

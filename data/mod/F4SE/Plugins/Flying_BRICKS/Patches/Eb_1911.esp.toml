@@ -28,8 +28,28 @@ id = "015159"
 ammo = "Fallout4.esm|01F66A"
 name = "Weap_Eb_1911_Giant"
 
+[[weapon]]
+id = "0008BB"
+ammo = "Fallout4.esm|01F66A"
+name = "Weap_Eb_1911_Thomas"
+
+[[weapon]]
+id = "0008BC"
+ammo = "Fallout4.esm|01F66A"
+name = "Weap_Eb_1911_Giant"
+
+[[weapon]]
+id = "0008BD"
+ammo = "Fallout4.esm|01F66A"
+name = "Weap_Eb_Compact1911"
+
 [[part]]
 id = "01511A"
+ammo = "Fallout4.esm|01F276"
+name = "mod_Eb_Compact1911_Mag_Colt_10mm"
+
+[[part]]
+id = "0009C3"
 ammo = "Fallout4.esm|01F276"
 name = "mod_Eb_Compact1911_Mag_Colt_10mm"
 
@@ -37,4 +57,10 @@ name = "mod_Eb_Compact1911_Mag_Colt_10mm"
 id = "0064BD"
 from = "Eb_1911.esp|01511A"
 to = "Eb_1911.esp|0064B7"
+name = "Burning Judgement spawns on .45, not 10mm"
+
+[[default]]
+id = "0008BD"
+from = "Eb_1911.esp|0009C3"
+to = "Eb_1911.esp|0009A5"
 name = "Burning Judgement spawns on .45, not 10mm"

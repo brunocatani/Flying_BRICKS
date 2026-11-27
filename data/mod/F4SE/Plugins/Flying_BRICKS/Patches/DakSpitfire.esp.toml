@@ -22,3 +22,18 @@ name = "00DakSpitfireUniqueDavid"
 id = "001F01"
 ammo = "Fallout4.esm|01F66A"
 name = "00DakSpitfireUniqueRaider"
+
+[[weapon]]
+id = "000833"
+ammo = "Fallout4.esm|01F66A"
+name = "00DakSpitfire"
+
+[[weapon]]
+id = "000834"
+ammo = "Fallout4.esm|01F66A"
+name = "00DakSpitfireUniqueRaider"
+
+[[weapon]]
+id = "000835"
+ammo = "Fallout4.esm|01F66A"
+name = "00DakSpitfireUniqueDavid"

@@ -22,3 +22,18 @@ name = "00DakRiotShotgunUniqueRaider"
 id = "0084B0"
 caliber = "20ga"
 name = "00DakRiotShotgunUniqueCamo"
+
+[[weapon]]
+id = "000841"
+caliber = "20ga"
+name = "00DakRiotShotgun"
+
+[[weapon]]
+id = "000842"
+caliber = "20ga"
+name = "00DakRiotShotgunUniqueCamo"
+
+[[weapon]]
+id = "000843"
+caliber = "20ga"
+name = "00DakRiotShotgunUniqueRaider"

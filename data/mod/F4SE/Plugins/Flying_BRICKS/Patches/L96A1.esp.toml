@@ -17,3 +17,8 @@ name = "L96A1"
 id = "0026E6"
 caliber = "762x51"
 name = "L96A1_Eliminator"
+
+[[weapon]]
+id = "00083A"
+caliber = "762x51"
+name = "L96A1_Eliminator"

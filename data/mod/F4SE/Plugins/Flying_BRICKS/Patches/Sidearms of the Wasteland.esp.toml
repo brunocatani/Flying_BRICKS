@@ -48,6 +48,21 @@ id = "00BFD0"
 caliber = "9x19"
 name = "ColtBeretta"
 
+[[weapon]]
+id = "00090A"
+ammo = "Fallout4.esm|01F66A"
+name = "Colt1911"
+
+[[weapon]]
+id = "00090B"
+caliber = "9x19"
+name = "ColtBrowning"
+
+[[weapon]]
+id = "00090C"
+caliber = "9x19"
+name = "ColtBeretta"
+
 [[part]]
 id = "000587"
 ammo = "Fallout4.esm|01F276"
@@ -88,6 +103,26 @@ id = "011497"
 ammo = "Fallout4.esm|09221C"
 name = "Colt1911_Caliber_44cal"
 
+[[part]]
+id = "000A4C"
+ammo = "Fallout4.esm|01F276"
+name = "Colt7520_Caliber_10mm"
+
+[[part]]
+id = "000A4D"
+ammo = "Fallout4.esm|01F66A"
+name = "Colt7520_Caliber_45cal"
+
+[[part]]
+id = "000A4E"
+caliber = "9x19"
+name = "Colt7520_Caliber_38cal"
+
+[[part]]
+id = "000AEA"
+ammo = "Fallout4.esm|09221C"
+name = "Colt1911_Caliber_44cal"
+
 [[damage]]
 id = "0005B4"
 damage = 22
@@ -95,5 +130,10 @@ name = "ColtClassicPlasma"
 
 [[damage]]
 id = "003641"
+damage = 22
+name = "ColtClassicPlasma"
+
+[[damage]]
+id = "000909"
 damage = 22
 name = "ColtClassicPlasma"

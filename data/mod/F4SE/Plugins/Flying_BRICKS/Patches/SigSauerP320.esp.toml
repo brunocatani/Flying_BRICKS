@@ -17,3 +17,8 @@ name = "WPNSigSauerP320"
 id = "016FEA"
 caliber = "9x19"
 name = "WPNSigSauerP320_Gordon"
+
+[[weapon]]
+id = "000851"
+caliber = "9x19"
+name = "WPNSigSauerP320_Gordon"

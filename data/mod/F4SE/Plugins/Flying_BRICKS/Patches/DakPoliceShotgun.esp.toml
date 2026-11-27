@@ -22,3 +22,18 @@ name = "00DakPoliceShotgunUnique1"
 id = "00A614"
 ammo = "Fallout4.esm|01F673"
 name = "00DakPoliceShotgunUnique2"
+
+[[weapon]]
+id = "000839"
+ammo = "Fallout4.esm|01F673"
+name = "00DakPoliceShotgun"
+
+[[weapon]]
+id = "00083A"
+ammo = "Fallout4.esm|01F673"
+name = "00DakPoliceShotgunUnique1"
+
+[[weapon]]
+id = "00083B"
+ammo = "Fallout4.esm|01F673"
+name = "00DakPoliceShotgunUnique2"

@@ -22,3 +22,18 @@ name = "WPNAK12"
 id = "052686"
 caliber = "545x39"
 name = "WPNAK74M"
+
+[[weapon]]
+id = "000921"
+ammo = "DLCNukaWorld.esm|037897"
+name = "WPNAKM"
+
+[[weapon]]
+id = "000922"
+caliber = "545x39"
+name = "WPNAK12"
+
+[[weapon]]
+id = "000923"
+caliber = "545x39"
+name = "WPNAK74M"

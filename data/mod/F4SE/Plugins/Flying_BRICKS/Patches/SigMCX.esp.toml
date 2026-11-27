@@ -27,3 +27,18 @@ name = "WPNMCXDRIFTER"
 id = "0030E0"
 caliber = "300blk"
 name = "WPNMCXFISHBONE"
+
+[[weapon]]
+id = "000945"
+caliber = "300blk"
+name = "WPNMCXHEROIC"
+
+[[weapon]]
+id = "000946"
+caliber = "300blk"
+name = "WPNMCXDRIFTER"
+
+[[weapon]]
+id = "000947"
+caliber = "300blk"
+name = "WPNMCXFISHBONE"

@@ -22,3 +22,13 @@ name = "00Dak1887UniqueT2"
 id = "03DBA4"
 ammo = "Fallout4.esm|01F673"
 name = "00Dak1887UniqueBrass"
+
+[[weapon]]
+id = "00083F"
+caliber = "20ga"
+name = "00Dak1887UniqueT2"
+
+[[weapon]]
+id = "000840"
+ammo = "Fallout4.esm|01F673"
+name = "00Dak1887UniqueBrass"

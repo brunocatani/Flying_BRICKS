@@ -48,6 +48,21 @@ id = "01319A"
 ammo = "Fallout4.esm|09221C"
 name = "WasteRevolver32rev"
 
+[[weapon]]
+id = "0008AB"
+caliber = "45longcolt"
+name = "WasteRevolverSAA"
+
+[[weapon]]
+id = "0008AC"
+ammo = "Fallout4.esm|09221C"
+name = "WasteRevolver32rev"
+
+[[weapon]]
+id = "0008AD"
+ammo = "Fallout4.esm|01F66B"
+name = "WasteRev_HuntingPistol"
+
 [[part]]
 id = "0004BC"
 ammo = "Fallout4.esm|09221C"
@@ -95,5 +110,30 @@ name = "mod_WasteRev_caliber45"
 
 [[part]]
 id = "02070C"
+ammo = "Fallout4.esm|01F673"
+name = "mod_WasteRev_caliber12g"
+
+[[part]]
+id = "000957"
+ammo = "Fallout4.esm|09221C"
+name = "mod_WasteRev_caliber44"
+
+[[part]]
+id = "000958"
+ammo = "Fallout4.esm|01F276"
+name = "mod_WasteRev_caliber10mm"
+
+[[part]]
+id = "000959"
+ammo = "Fallout4.esm|04CE87"
+name = "mod_WasteRev_caliber38"
+
+[[part]]
+id = "00095A"
+caliber = "45longcolt"
+name = "mod_WasteRev_caliber45"
+
+[[part]]
+id = "0009C7"
 ammo = "Fallout4.esm|01F673"
 name = "mod_WasteRev_caliber12g"

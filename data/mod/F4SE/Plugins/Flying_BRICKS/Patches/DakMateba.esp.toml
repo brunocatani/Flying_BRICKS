@@ -22,3 +22,18 @@ name = "00DakMatebaUniqueSerenity"
 id = "003699"
 ammo = "Fallout4.esm|09221C"
 name = "00DakMatebaUniqueElDiablo"
+
+[[weapon]]
+id = "000827"
+ammo = "Fallout4.esm|09221C"
+name = "00DakMateba"
+
+[[weapon]]
+id = "000828"
+ammo = "Fallout4.esm|09221C"
+name = "00DakMatebaUniqueSerenity"
+
+[[weapon]]
+id = "000829"
+ammo = "Fallout4.esm|09221C"
+name = "00DakMatebaUniqueElDiablo"

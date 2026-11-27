@@ -13,6 +13,11 @@ id = "00B04F"
 caliber = "12ga"
 name = "Dragon's Breath Shell"
 
+[[round]]
+id = "00085A"
+caliber = "12ga"
+name = "Dragon's Breath Shell"
+
 [[weapon]]
 id = "000F99"
 ammo = "Fallout4.esm|01F673"
@@ -20,5 +25,10 @@ name = "M500"
 
 [[part]]
 id = "004554"
+caliber = "12ga"
+name = "mod_M500_Ammo_DragonsBreath"
+
+[[part]]
+id = "0008E4"
 caliber = "12ga"
 name = "mod_M500_Ammo_DragonsBreath"

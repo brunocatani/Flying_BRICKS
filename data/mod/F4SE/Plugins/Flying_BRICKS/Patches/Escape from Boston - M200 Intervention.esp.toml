@@ -17,3 +17,8 @@ name = "WPNM200"
 id = "00B869"
 caliber = "408cheytec"
 name = "M200Pxncture"
+
+[[weapon]]
+id = "00083D"
+caliber = "408cheytec"
+name = "M200Pxncture"

@@ -12,3 +12,8 @@
 id = "006304"
 ammo = "Fallout4.esm|01F278"
 name = "WPNMWMcharlie"
+
+[[weapon]]
+id = "00083F"
+ammo = "Fallout4.esm|01F278"
+name = "WPNMWMcharlie"

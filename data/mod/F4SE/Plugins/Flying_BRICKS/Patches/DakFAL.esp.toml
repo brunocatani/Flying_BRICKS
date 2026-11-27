@@ -43,3 +43,23 @@ caliber = "762x51"
 [[weapon]]
 id = "000B71"
 caliber = "762x51"
+
+[[weapon]]
+id = "00083B"
+caliber = "762x51"
+name = "00DakFALUnique2"
+
+[[weapon]]
+id = "00083C"
+caliber = "762x51"
+name = "00DakFALUnique"
+
+[[weapon]]
+id = "00083D"
+caliber = "762x51"
+name = "00DakFAL"
+
+[[weapon]]
+id = "00083E"
+caliber = "762x51"
+name = "00DakFALUnique3"

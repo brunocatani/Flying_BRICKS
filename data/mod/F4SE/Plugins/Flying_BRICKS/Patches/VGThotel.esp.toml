@@ -28,6 +28,21 @@ id = "003091"
 ammo = "Fallout4.esm|01F66A"
 name = "WPNVGThotelGangster"
 
+[[weapon]]
+id = "00087B"
+ammo = "Fallout4.esm|01F66A"
+name = "WPNVGThotelSoldier"
+
+[[weapon]]
+id = "00087C"
+ammo = "Fallout4.esm|01F66A"
+name = "WPNVGThotelRock"
+
+[[weapon]]
+id = "00087D"
+ammo = "Fallout4.esm|01F66A"
+name = "WPNVGThotelGangster"
+
 [[part]]
 id = "003003"
 ammo = "Fallout4.esm|01F66A"
@@ -45,5 +60,25 @@ name = "Mag45ACP100RoundDrumsDUPLICATE001"
 
 [[part]]
 id = "00306A"
+ammo = "Fallout4.esm|01F276"
+name = "Mag10MM100RoundDrumsDUPLICATE001"
+
+[[part]]
+id = "00090A"
+ammo = "Fallout4.esm|01F66A"
+name = "Mag45ACP30RoundFastMagsDUPLICATE001"
+
+[[part]]
+id = "00092A"
+ammo = "Fallout4.esm|01F276"
+name = "Mag10MM50RoundDrumsDUPLICATE001"
+
+[[part]]
+id = "00092B"
+ammo = "Fallout4.esm|01F66A"
+name = "Mag45ACP100RoundDrumsDUPLICATE001"
+
+[[part]]
+id = "00092C"
 ammo = "Fallout4.esm|01F276"
 name = "Mag10MM100RoundDrumsDUPLICATE001"

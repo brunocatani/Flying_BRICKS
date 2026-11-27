@@ -23,6 +23,21 @@ id = "002F0F"
 caliber = "458socom"
 name = ".458 SOCOM Round"
 
+[[round]]
+id = "0008BE"
+caliber = "545x39"
+name = "5.45x39mm Round"
+
+[[round]]
+id = "0008BF"
+caliber = "762x25"
+name = "7.62x25mm Tokarev"
+
+[[round]]
+id = "0008C0"
+caliber = "458socom"
+name = ".458 SOCOM Round"
+
 [[weapon]]
 id = "000FA4"
 caliber = "762x39"
@@ -73,6 +88,51 @@ id = "006C94"
 caliber = "762x25"
 name = "WPNMk23Tokarev"
 
+[[weapon]]
+id = "0008B5"
+caliber = "762x39"
+name = "WPNAKM_LL"
+
+[[weapon]]
+id = "0008B6"
+caliber = "762x39"
+name = "WPNAKM_Unique_AK74"
+
+[[weapon]]
+id = "0008B7"
+caliber = "762x39"
+name = "WPNAKM_Preset_AKM"
+
+[[weapon]]
+id = "0008B8"
+caliber = "762x39"
+name = "WPNAKM_Preset_AKS74U"
+
+[[weapon]]
+id = "0008B9"
+caliber = "762x39"
+name = "WPNAKM_Preset_RPK"
+
+[[weapon]]
+id = "0008BA"
+caliber = "762x39"
+name = "WPNAKM_Unique_Metro"
+
+[[weapon]]
+id = "0008BB"
+caliber = "9x39"
+name = "WPNAKM_Unique_Prizrak"
+
+[[weapon]]
+id = "0008BC"
+caliber = "762x39"
+name = "WPNAKM_Preset_AKM_Cheat"
+
+[[weapon]]
+id = "0008BD"
+caliber = "762x25"
+name = "WPNMk23Tokarev"
+
 [[part]]
 id = "0026E2"
 caliber = "545x39"
@@ -100,5 +160,35 @@ name = "mod_AKM_Mag_6ExtMag545"
 
 [[part]]
 id = "002F10"
+caliber = "458socom"
+name = "mod_AKM_Mag_8Mag458SOCOM"
+
+[[part]]
+id = "0009B4"
+caliber = "545x39"
+name = "mod_AKM_Mag_3Mag545"
+
+[[part]]
+id = "0009B5"
+ammo = "Fallout4.esm|01F278"
+name = "mod_AKM_Mag_4Mag556"
+
+[[part]]
+id = "0009B6"
+ammo = "Fallout4.esm|01F276"
+name = "mod_AKM_Mag_5Mag10mm"
+
+[[part]]
+id = "0009B7"
+caliber = "762x25"
+name = "mod_AKM_Mag_7MagTokarev"
+
+[[part]]
+id = "0009BF"
+caliber = "545x39"
+name = "mod_AKM_Mag_6ExtMag545"
+
+[[part]]
+id = "0009CB"
 caliber = "458socom"
 name = "mod_AKM_Mag_8Mag458SOCOM"

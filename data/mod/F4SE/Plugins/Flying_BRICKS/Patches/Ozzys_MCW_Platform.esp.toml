@@ -42,3 +42,33 @@ name = "WPNSidewinder_CHEAT"
 id = "0072C4"
 caliber = "277sig"
 name = "WPNMCW68_CHEAT"
+
+[[weapon]]
+id = "0008EA"
+ammo = "Fallout4.esm|01F278"
+name = "WPNRaven"
+
+[[weapon]]
+id = "0008EB"
+caliber = "458socom"
+name = "WPNSidewinder"
+
+[[weapon]]
+id = "0008EC"
+caliber = "277sig"
+name = "WPNMCW68"
+
+[[weapon]]
+id = "0008ED"
+ammo = "Fallout4.esm|01F278"
+name = "WPNMCW_CHEAT"
+
+[[weapon]]
+id = "0008EE"
+caliber = "458socom"
+name = "WPNSidewinder_CHEAT"
+
+[[weapon]]
+id = "0008EF"
+caliber = "277sig"
+name = "WPNMCW68_CHEAT"

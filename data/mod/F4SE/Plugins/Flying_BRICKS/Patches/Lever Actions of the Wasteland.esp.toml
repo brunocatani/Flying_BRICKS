@@ -37,3 +37,28 @@ name = "mod_GeckoLeverRifle_CALIBER_10mm"
 id = "006473"
 ammo = "DLCCoast.esm|02C8B1"
 name = "mod_GeckoLeverRifle_CALIBER_45-70"
+
+[[part]]
+id = "000950"
+ammo = "Fallout4.esm|01F66A"
+name = "mod_GeckoLeverRifle_CALIBER_45"
+
+[[part]]
+id = "000951"
+ammo = "Fallout4.esm|09221C"
+name = "mod_GeckoLeverRifle_CALIBER_44"
+
+[[part]]
+id = "000952"
+ammo = "Fallout4.esm|04CE87"
+name = "mod_GeckoLeverRifle_CALIBER_38"
+
+[[part]]
+id = "000953"
+ammo = "Fallout4.esm|01F276"
+name = "mod_GeckoLeverRifle_CALIBER_10mm"
+
+[[part]]
+id = "000954"
+ammo = "DLCCoast.esm|02C8B1"
+name = "mod_GeckoLeverRifle_CALIBER_45-70"

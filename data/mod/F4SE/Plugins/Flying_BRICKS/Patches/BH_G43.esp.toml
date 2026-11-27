@@ -13,7 +13,17 @@ id = "000001"
 caliber = "8x57"
 name = "WPN_BHG43"
 
+[[weapon]]
+id = "00083A"
+caliber = "8x57"
+name = "WPN_BHG43"
+
 [[part]]
 id = "00195C"
+caliber = "762x51"
+name = "mod_BHG43_Ammo_308"
+
+[[part]]
+id = "0008BB"
 caliber = "762x51"
 name = "mod_BHG43_Ammo_308"

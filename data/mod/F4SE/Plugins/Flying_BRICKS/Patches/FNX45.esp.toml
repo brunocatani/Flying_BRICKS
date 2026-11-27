@@ -37,3 +37,13 @@ name = "mod_FNX45_Mag_Standard_10mm"
 id = "000801"
 ammo = "Fallout4.esm|01F66A"
 name = "mod_FNX45_Mag_Standard_45"
+
+[[part]]
+id = "000886"
+ammo = "Fallout4.esm|01F276"
+name = "mod_FNX45_Mag_Standard_10mm"
+
+[[part]]
+id = "000887"
+ammo = "Fallout4.esm|01F66A"
+name = "mod_FNX45_Mag_Standard_45"

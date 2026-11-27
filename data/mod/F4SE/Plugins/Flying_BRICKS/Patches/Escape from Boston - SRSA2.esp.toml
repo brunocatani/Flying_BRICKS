@@ -13,6 +13,11 @@ id = "00A9AD"
 caliber = "338lm"
 name = ".338 Lapua Magnum"
 
+[[round]]
+id = "000878"
+caliber = "338lm"
+name = ".338 Lapua Magnum"
+
 [[weapon]]
 id = "000F9A"
 caliber = "338lm"
@@ -20,5 +25,10 @@ name = "SRSA2"
 
 [[part]]
 id = "00B15C"
+ammo = "Fallout4.esm|01F66B"
+name = "mod_SRSA2_Mag_10Rnd"
+
+[[part]]
+id = "000953"
 ammo = "Fallout4.esm|01F66B"
 name = "mod_SRSA2_Mag_10Rnd"

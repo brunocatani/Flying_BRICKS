@@ -25,3 +25,13 @@ caliber = "3006"
 [[weapon]]
 id = "000E97"
 caliber = "3006"
+
+[[weapon]]
+id = "00082A"
+caliber = "3006"
+name = "00DakRevolverRifle"
+
+[[weapon]]
+id = "00082B"
+caliber = "3006"
+name = "00DakRevolverRifleUnique"

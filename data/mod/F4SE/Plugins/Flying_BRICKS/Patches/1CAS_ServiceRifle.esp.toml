@@ -28,6 +28,16 @@ id = "00D8A5"
 ammo = "Fallout4.esm|01F278"
 name = "SREP_XM16E1"
 
+[[weapon]]
+id = "0008FF"
+caliber = "762x51"
+name = "SREP_AR10"
+
+[[weapon]]
+id = "000900"
+ammo = "Fallout4.esm|01F278"
+name = "SREP_XM16E1"
+
 [[part]]
 id = "00C7BA"
 ammo = "Fallout4.esm|01F276"
@@ -57,3 +67,28 @@ name = "mod_SREP_M26MASSDummy"
 id = "01F02A"
 ammo = "Fallout4.esm|01F276"
 name = "1CAS_mod_ServiceRifle_Receiver_Tier3_SMG_OBSELETE"
+
+[[part]]
+id = "000A34"
+ammo = "Fallout4.esm|01F276"
+name = "mod_SREP_Receiver_Tier3_SMG"
+
+[[part]]
+id = "000A37"
+ammo = "Fallout4.esm|01F66A"
+name = "mod_SREP_Receiver_Tier4_SMG45"
+
+[[part]]
+id = "000A84"
+ammo = "Fallout4.esm|01F276"
+name = "mod_SREP_receiver_Tier4_SMG_commando"
+
+[[part]]
+id = "000AB0"
+ammo = "Fallout4.esm|01F673"
+name = "mod_SREP_MasterKeyDummy"
+
+[[part]]
+id = "000AB1"
+ammo = "Fallout4.esm|01F673"
+name = "mod_SREP_M26MASSDummy"

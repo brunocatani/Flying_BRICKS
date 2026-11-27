@@ -93,7 +93,97 @@ id = "00C3D1"
 ammo = "Fallout4.esm|01F278"
 name = "WPNWMK18"
 
+[[weapon]]
+id = "0008F6"
+ammo = "Fallout4.esm|01F278"
+name = "WPNWZXM4"
+
+[[weapon]]
+id = "0008F7"
+ammo = "Fallout4.esm|01F278"
+name = "WPNWZXM4SwattMaster"
+
+[[weapon]]
+id = "0008F8"
+ammo = "Fallout4.esm|01F278"
+name = "WPNWZM16"
+
+[[weapon]]
+id = "0008F9"
+ammo = "Fallout4.esm|01F278"
+name = "WPNWZM16Rattler"
+
+[[weapon]]
+id = "0008FA"
+ammo = "Fallout4.esm|01F278"
+name = "WPNWZM16SpaceExplorer"
+
+[[weapon]]
+id = "0008FB"
+ammo = "Fallout4.esm|01F278"
+name = "WPNWZM16TalonEnvy"
+
+[[weapon]]
+id = "0008FC"
+ammo = "Fallout4.esm|01F278"
+name = "WPNWZM16Warlock"
+
+[[weapon]]
+id = "0008FD"
+ammo = "Fallout4.esm|01F278"
+name = "WPNWZXM4BattleDoc"
+
+[[weapon]]
+id = "0008FE"
+ammo = "Fallout4.esm|01F278"
+name = "WPNWZM16A1"
+
+[[weapon]]
+id = "0008FF"
+ammo = "Fallout4.esm|01F66A"
+name = "WPNWZM16K"
+
+[[weapon]]
+id = "000900"
+ammo = "Fallout4.esm|01F278"
+name = "WPNWZCAR15"
+
+[[weapon]]
+id = "000901"
+ammo = "Fallout4.esm|01F278"
+name = "WPNWZXM4VexLord"
+
+[[weapon]]
+id = "000902"
+ammo = "Fallout4.esm|01F278"
+name = "WPNWZXM4WesternWall"
+
+[[weapon]]
+id = "000903"
+ammo = "Fallout4.esm|01F278"
+name = "WPNWZXM4WhiteRabbit"
+
+[[weapon]]
+id = "000904"
+ammo = "Fallout4.esm|01F278"
+name = "WPNWZXM4Souvenir"
+
+[[weapon]]
+id = "000905"
+ammo = "Fallout4.esm|01F278"
+name = "WPNWZXM4GreatPacific"
+
+[[weapon]]
+id = "000906"
+ammo = "Fallout4.esm|01F278"
+name = "WPNWMK18"
+
 [[part]]
 id = "00C3E1"
+ammo = "Fallout4.esm|01F279"
+name = "[MAGAZINE] .50 SOCOM 10-Round Mags"
+
+[[part]]
+id = "000ACE"
 ammo = "Fallout4.esm|01F279"
 name = "[MAGAZINE] .50 SOCOM 10-Round Mags"

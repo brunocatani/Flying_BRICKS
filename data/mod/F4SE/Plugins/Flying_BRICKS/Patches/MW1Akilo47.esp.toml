@@ -18,6 +18,16 @@ id = "00C768"
 caliber = "545x39"
 name = "5.45x39mm"
 
+[[round]]
+id = "0008F2"
+caliber = "762x39"
+name = "7.62x39mm"
+
+[[round]]
+id = "0008F3"
+caliber = "545x39"
+name = "5.45x39mm"
+
 [[weapon]]
 id = "006304"
 caliber = "762x39"
@@ -68,6 +78,56 @@ id = "00C8C0"
 caliber = "762x39"
 name = "WPNMW1AkiloAK103Dust"
 
+[[weapon]]
+id = "0008E1"
+caliber = "762x39"
+name = "WPNMW1Akilo47"
+
+[[weapon]]
+id = "0008E8"
+caliber = "762x39"
+name = "WPNMW1Akilo47V3"
+
+[[weapon]]
+id = "0008E9"
+caliber = "762x39"
+name = "WPNMW1Akilo47V10"
+
+[[weapon]]
+id = "0008EA"
+caliber = "762x39"
+name = "WPNMW1Akilo47V26"
+
+[[weapon]]
+id = "0008EC"
+caliber = "762x39"
+name = "WPNMW1Akilo56"
+
+[[weapon]]
+id = "0008ED"
+caliber = "762x39"
+name = "WPNMW1Akiloakm"
+
+[[weapon]]
+id = "0008EE"
+caliber = "762x39"
+name = "WPNMW1AkiloAK74"
+
+[[weapon]]
+id = "0008EF"
+caliber = "762x39"
+name = "WPNMW1AkiloAK103"
+
+[[weapon]]
+id = "0008F0"
+caliber = "762x39"
+name = "WPNMW1AkiloRPK"
+
+[[weapon]]
+id = "0008F1"
+caliber = "762x39"
+name = "WPNMW1AkiloAK103Dust"
+
 [[part]]
 id = "00C670"
 caliber = "545x39"
@@ -88,7 +148,32 @@ id = "00C7F4"
 caliber = "545x39"
 name = "[Mag] 45 Round Mag"
 
+[[part]]
+id = "0009F2"
+caliber = "545x39"
+name = "[Mag] 5.45x39mm 30-Round Mags"
+
+[[part]]
+id = "000A42"
+caliber = "545x39"
+name = "[Mag] 60 Round Mag"
+
+[[part]]
+id = "000A43"
+caliber = "545x39"
+name = "[Mag] 20 Round Mag"
+
+[[part]]
+id = "000A44"
+caliber = "545x39"
+name = "[Mag] 45 Round Mag"
+
 [[damage]]
 id = "00C7EC"
+damage = 32
+name = "WPNMW1Akilo47V21"
+
+[[damage]]
+id = "0008EB"
 damage = 32
 name = "WPNMW1Akilo47V21"

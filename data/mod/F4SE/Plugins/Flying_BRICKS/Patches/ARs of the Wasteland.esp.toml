@@ -57,3 +57,23 @@ name = "mod_GeckoARmRifle_CALIBER_5mm"
 id = "0064D5"
 ammo = "Fallout4.esm|01F276"
 name = "mod_GeckoARmRifle_CALIBER_10mm"
+
+[[part]]
+id = "0009FD"
+ammo = "Fallout4.esm|01F278"
+name = "mod_GeckoARmRifle_CALIBER_556"
+
+[[part]]
+id = "0009FE"
+ammo = "Fallout4.esm|01F66B"
+name = "mod_GeckoARmRifle_CALIBER_308"
+
+[[part]]
+id = "0009FF"
+ammo = "Fallout4.esm|01F66C"
+name = "mod_GeckoARmRifle_CALIBER_5mm"
+
+[[part]]
+id = "000A2D"
+ammo = "Fallout4.esm|01F276"
+name = "mod_GeckoARmRifle_CALIBER_10mm"

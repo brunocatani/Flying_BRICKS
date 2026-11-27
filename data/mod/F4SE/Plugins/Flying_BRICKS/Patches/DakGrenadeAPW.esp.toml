@@ -22,3 +22,13 @@ name = "00DakAPWUnique1"
 id = "0045CE"
 damage = 55
 name = "00DakAPWUnique2"
+
+[[damage]]
+id = "00085C"
+damage = 55
+name = "00DakAPWUnique1"
+
+[[damage]]
+id = "00085D"
+damage = 55
+name = "00DakAPWUnique2"

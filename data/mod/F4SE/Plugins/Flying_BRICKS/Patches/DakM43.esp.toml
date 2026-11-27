@@ -22,3 +22,18 @@ name = "00DakM43UniqueGobi"
 id = "00376F"
 ammo = "Fallout4.esm|01F278"
 name = "00DakM43UniqueGunner"
+
+[[weapon]]
+id = "00083A"
+ammo = "Fallout4.esm|01F278"
+name = "00DakM43UniqueGobi"
+
+[[weapon]]
+id = "00083B"
+ammo = "Fallout4.esm|01F278"
+name = "00DakM43UniqueGunner"
+
+[[weapon]]
+id = "00083C"
+ammo = "Fallout4.esm|01F278"
+name = "00DakM43"

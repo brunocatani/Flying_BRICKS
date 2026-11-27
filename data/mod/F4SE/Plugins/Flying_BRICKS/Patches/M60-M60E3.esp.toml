@@ -13,6 +13,11 @@ id = "00EBE4"
 caliber = "762x51"
 name = "7.62x51 NATO - Linked"
 
+[[round]]
+id = "00081B"
+caliber = "762x51"
+name = "7.62x51 NATO - Linked"
+
 [[weapon]]
 id = "001F2D"
 caliber = "762x51"
@@ -25,5 +30,20 @@ name = "M60_Rambo"
 
 [[weapon]]
 id = "013088"
+caliber = "762x51"
+name = "M60E3"
+
+[[weapon]]
+id = "000818"
+caliber = "762x51"
+name = "M60"
+
+[[weapon]]
+id = "000819"
+caliber = "762x51"
+name = "M60_Rambo"
+
+[[weapon]]
+id = "00081A"
 caliber = "762x51"
 name = "M60E3"

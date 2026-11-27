@@ -1,5 +1,15 @@
 # Changelog
 
+## Unreleased
+
+### Fixed
+
+- Patch files cover compacted, ESL-flagged copies of 98 weapon plugins, whose
+  guns, caliber parts and own rounds have other form IDs than the copies the
+  files were written for. Those guns had kept the round their plugin gave
+  them, and the plugins' own rounds had kept their damage and flight.
+- The Browning Hi-Power fires 9x19: its patch file's first row was not read.
+
 ## 1.0.2
 
 ### Added

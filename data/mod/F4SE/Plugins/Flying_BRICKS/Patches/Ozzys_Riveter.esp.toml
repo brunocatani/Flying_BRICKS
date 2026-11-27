@@ -28,6 +28,26 @@ id = "006E7A"
 caliber = "410"
 name = "410 Gauge Shotgun Shell [Ball]"
 
+[[round]]
+id = "0008A1"
+caliber = "410"
+name = "410 Gauge Shotgun Shell"
+
+[[round]]
+id = "0008A2"
+caliber = "410"
+name = "410 Gauge Shotgun Shell [Slug]"
+
+[[round]]
+id = "0008A3"
+caliber = "410"
+name = "410 Gauge Shotgun Shell [Incendiary]"
+
+[[round]]
+id = "0008A4"
+caliber = "410"
+name = "410 Gauge Shotgun Shell [Ball]"
+
 [[weapon]]
 id = "000F9D"
 caliber = "410"
@@ -50,5 +70,25 @@ name = "mod_Riveter_AmmoType_Incendiary"
 
 [[part]]
 id = "006E79"
+caliber = "410"
+name = "mod_Riveter_AmmoType_Ball"
+
+[[part]]
+id = "0009DE"
+caliber = "410"
+name = "mod_Riveter_AmmoType_Standard"
+
+[[part]]
+id = "0009DF"
+caliber = "410"
+name = "mod_Riveter_AmmoType_Slugs"
+
+[[part]]
+id = "0009E0"
+caliber = "410"
+name = "mod_Riveter_AmmoType_Incendiary"
+
+[[part]]
+id = "0009E1"
 caliber = "410"
 name = "mod_Riveter_AmmoType_Ball"

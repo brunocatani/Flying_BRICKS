@@ -17,3 +17,13 @@ name = "01F4NV_44_Magnum"
 id = "006D0C"
 ammo = "Fallout4.esm|09221C"
 name = "01F4NV_44_Magnum_Unique"
+
+[[weapon]]
+id = "000844"
+ammo = "Fallout4.esm|09221C"
+name = "01F4NV_44_Magnum"
+
+[[weapon]]
+id = "000845"
+ammo = "Fallout4.esm|09221C"
+name = "01F4NV_44_Magnum_Unique"

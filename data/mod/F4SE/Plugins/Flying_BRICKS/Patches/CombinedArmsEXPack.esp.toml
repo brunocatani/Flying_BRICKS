@@ -23,6 +23,21 @@ id = "007D04"
 caliber = "57x28"
 name = "FN 5.7x28mm"
 
+[[round]]
+id = "00092C"
+caliber = "57x28"
+name = "FN 5.7x28mm"
+
+[[round]]
+id = "00092D"
+caliber = "22magnum"
+name = ".22 Micro Magnum"
+
+[[round]]
+id = "00092E"
+caliber = "9x18"
+name = "9x18mm Makarov"
+
 [[weapon]]
 id = "001F1B"
 ammo = "Fallout4.esm|01F278"
@@ -68,6 +83,51 @@ id = "007557"
 caliber = "57x28"
 name = "CombinedArms_P90"
 
+[[weapon]]
+id = "000923"
+ammo = "Fallout4.esm|01F278"
+name = "CombinedArms_Mk12"
+
+[[weapon]]
+id = "000924"
+caliber = "57x28"
+name = "CombinedArms_P90"
+
+[[weapon]]
+id = "000925"
+caliber = "9x18"
+name = "Cheat_CombinedArms_MakarovPM"
+
+[[weapon]]
+id = "000926"
+ammo = "Fallout4.esm|01F278"
+name = "Cheat_CombinedArms_Mk12"
+
+[[weapon]]
+id = "000927"
+caliber = "57x28"
+name = "Cheat_CombinedArms_P90"
+
+[[weapon]]
+id = "000928"
+caliber = "57x28"
+name = "LevelledList_CombinedArms_P90"
+
+[[weapon]]
+id = "000929"
+caliber = "9x18"
+name = "LevelledList_CombinedArms_MakarovPM"
+
+[[weapon]]
+id = "00092A"
+ammo = "Fallout4.esm|01F278"
+name = "LevelledList_CombinedArms_Mk12"
+
+[[weapon]]
+id = "00092B"
+caliber = "9x18"
+name = "CombinedArms_MakarovPM"
+
 [[part]]
 id = "001F3C"
 caliber = "22magnum"
@@ -107,3 +167,43 @@ name = "mod_Makarov_Mag_9_9x19_80"
 id = "007556"
 caliber = "57x28"
 name = "mod_P90_Magazine_1_57_50"
+
+[[part]]
+id = "000B72"
+caliber = "9x19"
+name = "mod_Makarov_Mag_9_9x19_80"
+
+[[part]]
+id = "000B78"
+caliber = "9x19"
+name = "mod_Makarov_Mag_2_9x19_8"
+
+[[part]]
+id = "000B79"
+caliber = "9x18"
+name = "mod_Makarov_Mag_8_9x18_80"
+
+[[part]]
+id = "000B8B"
+caliber = "57x28"
+name = "mod_P90_Magazine_1_57_50"
+
+[[part]]
+id = "000BC4"
+caliber = "300blk"
+name = "mod_MK12_Magazine_4_300blk_30"
+
+[[part]]
+id = "000C12"
+caliber = "50beowulf"
+name = "mod_MK12_Magazine_5_50B_10"
+
+[[part]]
+id = "000C3A"
+caliber = "9x18"
+name = "mod_Makarov_Mag_1_9x18_8"
+
+[[part]]
+id = "000C40"
+caliber = "22magnum"
+name = "mod_P90_Magazine_2_22_50"

@@ -17,3 +17,8 @@ name = "WPNF4NV_AMR"
 id = "0098F6"
 damage = 120
 name = "WPNF4NV_PastaMaterielRifle"
+
+[[damage]]
+id = "00082D"
+damage = 120
+name = "WPNF4NV_PastaMaterielRifle"

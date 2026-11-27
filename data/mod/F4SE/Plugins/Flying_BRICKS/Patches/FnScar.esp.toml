@@ -17,3 +17,8 @@ name = "WPNSCAR"
 id = "002096"
 caliber = "762x51"
 name = "WPNSCARWARBIRD"
+
+[[weapon]]
+id = "000994"
+caliber = "762x51"
+name = "WPNSCARWARBIRD"

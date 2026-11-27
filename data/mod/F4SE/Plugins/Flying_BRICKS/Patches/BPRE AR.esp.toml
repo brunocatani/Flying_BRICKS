@@ -17,3 +17,13 @@ name = "WPNBCM_AR15"
 id = "0149D6"
 ammo = "Fallout4.esm|01F278"
 name = "WPNRONHK416"
+
+[[weapon]]
+id = "000840"
+ammo = "Fallout4.esm|01F278"
+name = "WPNBCM_AR15"
+
+[[weapon]]
+id = "000841"
+ammo = "Fallout4.esm|01F278"
+name = "WPNRONHK416"

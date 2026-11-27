@@ -28,7 +28,27 @@ id = "0036B7"
 ammo = "Fallout4.esm|04CE87"
 name = "00DakMACUniqueRaider"
 
+[[weapon]]
+id = "00084C"
+ammo = "Fallout4.esm|04CE87"
+name = "00DakMACUniqueBlade"
+
+[[weapon]]
+id = "00084D"
+ammo = "Fallout4.esm|04CE87"
+name = "00DakMACUniqueL4D"
+
+[[weapon]]
+id = "00084E"
+ammo = "Fallout4.esm|04CE87"
+name = "00DakMACUniqueRaider"
+
 [[part]]
 id = "0036BF"
+ammo = "Fallout4.esm|01F66A"
+name = "00Dakmod_MAC_Receiver_Automatic1_and_Converted"
+
+[[part]]
+id = "0008AD"
 ammo = "Fallout4.esm|01F66A"
 name = "00Dakmod_MAC_Receiver_Automatic1_and_Converted"

@@ -13,6 +13,11 @@ id = "005457"
 caliber = "hk46x30mm"
 name = "4.6x30 Round"
 
+[[round]]
+id = "00086B"
+caliber = "hk46x30mm"
+name = "4.6x30 Round"
+
 [[weapon]]
 id = "00174B"
 caliber = "hk46x30mm"
@@ -20,5 +25,15 @@ name = "WPNMP7A2"
 
 [[weapon]]
 id = "021DE3"
+caliber = "hk46x30mm"
+name = "WPNMP7A2LW"
+
+[[weapon]]
+id = "000869"
+caliber = "hk46x30mm"
+name = "WPNMP7A2"
+
+[[weapon]]
+id = "00086A"
 caliber = "hk46x30mm"
 name = "WPNMP7A2LW"

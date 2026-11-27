@@ -17,3 +17,8 @@ name = "WPNSVU"
 id = "008208"
 caliber = "9x19"
 name = "WPNMP443"
+
+[[weapon]]
+id = "00082F"
+caliber = "9x19"
+name = "WPNMP443"

@@ -32,3 +32,23 @@ name = "WPNFSS"
 id = "00768B"
 ammo = "Fallout4.esm|01F278"
 name = "WPNIcarus"
+
+[[weapon]]
+id = "0003BA"
+caliber = "458socom"
+name = "WPNFTAC"
+
+[[weapon]]
+id = "0003BB"
+ammo = "Fallout4.esm|01F278"
+name = "WPNM16"
+
+[[weapon]]
+id = "0003BC"
+caliber = "57x28"
+name = "WPNFSS"
+
+[[weapon]]
+id = "0003BD"
+ammo = "Fallout4.esm|01F278"
+name = "WPNIcarus"

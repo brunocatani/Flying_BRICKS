@@ -17,3 +17,13 @@ name = "WPNAKite"
 id = "0073BB"
 ammo = "Fallout4.esm|01F278"
 name = "WPNAKite-DMR"
+
+[[weapon]]
+id = "0008C5"
+ammo = "Fallout4.esm|01F278"
+name = "WPNAKite"
+
+[[weapon]]
+id = "0008C6"
+ammo = "Fallout4.esm|01F278"
+name = "WPNAKite-DMR"

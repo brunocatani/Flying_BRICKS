@@ -27,3 +27,18 @@ name = "G3SD"
 id = "0037A8"
 caliber = "762x51"
 name = "HEAT"
+
+[[weapon]]
+id = "0008AF"
+caliber = "762x51"
+name = "HK51"
+
+[[weapon]]
+id = "0008B0"
+caliber = "762x51"
+name = "G3SD"
+
+[[weapon]]
+id = "0008B1"
+caliber = "762x51"
+name = "HEAT"

@@ -33,6 +33,21 @@ id = "007C99"
 ammo = "Fallout4.esm|01F673"
 name = "Saiga12"
 
+[[weapon]]
+id = "0009F1"
+caliber = "357mag"
+name = "MP412"
+
+[[weapon]]
+id = "0009F2"
+ammo = "Fallout4.esm|01F673"
+name = "Saiga12"
+
+[[weapon]]
+id = "0009F3"
+caliber = "9x18"
+name = "StechkinAPS"
+
 [[part]]
 id = "001783"
 caliber = "9x18"
@@ -97,3 +112,68 @@ name = "mod_MP412_Cylinder_HighCaliber"
 id = "005DB3"
 ammo = "Fallout4.esm|01F673"
 name = "mod_MP412_Cylinder_Shotgun"
+
+[[part]]
+id = "000C4A"
+ammo = "Fallout4.esm|01F673"
+name = "mod_MP412_Cylinder_Shotgun"
+
+[[part]]
+id = "000C4B"
+ammo = "Fallout4.esm|01F279"
+name = "mod_MP412_Cylinder_HighCaliber"
+
+[[part]]
+id = "000C9E"
+ammo = "Fallout4.esm|01F66A"
+name = "mod_Bizon_Magazine_48_HC"
+
+[[part]]
+id = "000C9F"
+caliber = "9x18"
+name = "mod_Bizon_Magazine_86_LC"
+
+[[part]]
+id = "000CDC"
+caliber = "762x54r"
+name = "mod_SVD_Magazine_10_HE"
+
+[[part]]
+id = "000CDD"
+ammo = "Fallout4.esm|01F66C"
+name = "mod_SVD_Magazine_6_HC"
+
+[[part]]
+id = "000CDE"
+ammo = "Fallout4.esm|01F278"
+name = "mod_SVD_Magazine_14_LC"
+
+[[part]]
+id = "000CDF"
+caliber = "762x54r"
+name = "mod_SVD_Magazine_10_HV"
+
+[[part]]
+id = "000CE0"
+caliber = "762x54r"
+name = "mod_SVD_Magazine_10_Flechette"
+
+[[part]]
+id = "000CE1"
+caliber = "762x54r"
+name = "mod_SVD_Magazine_10_AP"
+
+[[part]]
+id = "000D09"
+ammo = "Fallout4.esm|01F66A"
+name = "mod_APS_AmmoType_45Cal"
+
+[[part]]
+id = "000D0A"
+ammo = "Fallout4.esm|01F276"
+name = "mod_APS_AmmoType_10mm"
+
+[[part]]
+id = "000D0F"
+caliber = "762x54r"
+name = "mod_SVD_Magazine_10"

@@ -17,3 +17,13 @@ name = "00DakRollingBlock"
 id = "011627"
 ammo = "DLCCoast.esm|02C8B1"
 name = "00DakRollingBlockUnique"
+
+[[weapon]]
+id = "000823"
+ammo = "DLCCoast.esm|02C8B1"
+name = "00DakRollingBlock"
+
+[[weapon]]
+id = "000824"
+ammo = "DLCCoast.esm|02C8B1"
+name = "00DakRollingBlockUnique"

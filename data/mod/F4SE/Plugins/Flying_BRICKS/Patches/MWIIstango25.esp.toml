@@ -13,6 +13,11 @@ id = "0028AF"
 caliber = "762x51"
 name = "7.62 NATO"
 
+[[round]]
+id = "0008BE"
+caliber = "762x51"
+name = "7.62 NATO"
+
 [[weapon]]
 id = "000F99"
 caliber = "762x51"
@@ -20,5 +25,10 @@ name = "WPNMWIIstango25"
 
 [[weapon]]
 id = "0028CD"
+caliber = "762x51"
+name = "WPNMWIIstango25_Boneshaker"
+
+[[weapon]]
+id = "0008BD"
 caliber = "762x51"
 name = "WPNMWIIstango25_Boneshaker"

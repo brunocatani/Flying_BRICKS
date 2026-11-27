@@ -17,3 +17,8 @@ name = "WPN_GIAT_FAMAS"
 id = "0073A3"
 ammo = "Fallout4.esm|01F278"
 name = "WPN_GIAT_FAMASUNIQUE"
+
+[[weapon]]
+id = "000849"
+ammo = "Fallout4.esm|01F278"
+name = "WPN_GIAT_FAMASUNIQUE"

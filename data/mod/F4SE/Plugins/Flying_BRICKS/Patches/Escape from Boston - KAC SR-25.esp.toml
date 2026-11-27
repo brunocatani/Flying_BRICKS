@@ -27,3 +27,23 @@ name = "WPN_G28Flecktarn"
 id = "007125"
 caliber = "762x51"
 name = "WPN_SR25GDS"
+
+[[weapon]]
+id = "00092D"
+caliber = "762x51"
+name = "WPN_G28"
+
+[[weapon]]
+id = "00092E"
+caliber = "762x51"
+name = "WPN_SR25"
+
+[[weapon]]
+id = "00092F"
+caliber = "762x51"
+name = "WPN_G28Flecktarn"
+
+[[weapon]]
+id = "000930"
+caliber = "762x51"
+name = "WPN_SR25GDS"

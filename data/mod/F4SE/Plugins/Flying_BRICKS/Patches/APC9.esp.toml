@@ -37,3 +37,23 @@ name = "mod_MP9_AmmoConversion_38"
 id = "002871"
 ammo = "Fallout4.esm|01F66A"
 name = "mod_MP9_AmmoConversion_45"
+
+[[part]]
+id = "000A69"
+ammo = "Fallout4.esm|04CE87"
+name = "mod_APC9_AmmoConversion_38"
+
+[[part]]
+id = "000A6A"
+ammo = "Fallout4.esm|01F66A"
+name = "mod_APC9_AmmoConversion_45"
+
+[[part]]
+id = "000A6D"
+ammo = "Fallout4.esm|04CE87"
+name = "mod_MP9_AmmoConversion_38"
+
+[[part]]
+id = "000A6E"
+ammo = "Fallout4.esm|01F66A"
+name = "mod_MP9_AmmoConversion_45"

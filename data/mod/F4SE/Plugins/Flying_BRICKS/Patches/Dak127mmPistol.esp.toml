@@ -22,3 +22,13 @@ name = "00Dak127mmUniqueBOS"
 id = "001F07"
 caliber = "127x55"
 name = "00Dak127mmUniqueCamo"
+
+[[weapon]]
+id = "000824"
+caliber = "127x55"
+name = "00Dak127mmUniqueBOS"
+
+[[weapon]]
+id = "000825"
+caliber = "127x55"
+name = "00Dak127mmUniqueCamo"

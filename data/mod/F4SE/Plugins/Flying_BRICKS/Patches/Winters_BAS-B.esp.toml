@@ -13,6 +13,11 @@ id = "006D08"
 caliber = "277sig"
 name = "6.8mm Wrath"
 
+[[round]]
+id = "00088A"
+caliber = "277sig"
+name = "6.8mm Wrath"
+
 [[weapon]]
 id = "000F9D"
 caliber = "277sig"

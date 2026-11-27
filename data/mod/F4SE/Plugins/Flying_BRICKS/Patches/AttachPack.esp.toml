@@ -102,3 +102,98 @@ name = "00APmod_Minigun_BarrelMinigun_SMMG10mm"
 id = "11A6BF"
 ammo = "Fallout4.esm|01F279"
 name = "00APmod_DoubleBarrelShotgun_Receiver_50Cal"
+
+[[part]]
+id = "000B5B"
+ammo = "Fallout4.esm|01F278"
+name = "00APDLC04_mod_HandmadeGun_Mag_InfilSmall"
+
+[[part]]
+id = "000B5C"
+ammo = "Fallout4.esm|01F278"
+name = "00APDLC04_mod_HandmadeGun_Mag_InfilLarge"
+
+[[part]]
+id = "000B6B"
+ammo = "Fallout4.esm|01F278"
+name = "00APDLC03_mod_RadiumRifle_Mag_556"
+
+[[part]]
+id = "000B6D"
+ammo = "Fallout4.esm|01F278"
+name = "00APDLC03_mod_RadiumRifle_Mag_556Small"
+
+[[part]]
+id = "000B85"
+ammo = "Fallout4.esm|01F279"
+name = "00APmod_RailwayRifle_Receiver_50"
+
+[[part]]
+id = "000B89"
+ammo = "Fallout4.esm|01F278"
+name = "00APDLC03_mod_RadiumRifle_Mag_556Drum"
+
+[[part]]
+id = "000B8B"
+ammo = "Fallout4.esm|04CE87"
+name = "00APmod_44_Receiver_38"
+
+[[part]]
+id = "000B97"
+ammo = "DLCCoast.esm|02C8B1"
+name = "00APDLC04mod_Revolver_Receiver_4570"
+
+[[part]]
+id = "000B9C"
+ammo = "DLCCoast.esm|02C8B1"
+name = "00APDLC04mod_Revolver_Receiver_SnakeShot"
+
+[[part]]
+id = "000B9D"
+ammo = "Fallout4.esm|09221C"
+name = "00APmod_10mm_Receiver_Magnum"
+
+[[part]]
+id = "000BB9"
+ammo = "Fallout4.esm|04CE87"
+name = "00APmod_PipeRevolver_Receiver_8Shot38"
+
+[[part]]
+id = "000BBA"
+ammo = "Fallout4.esm|01F673"
+name = "00APmod_PipeRevolver_Receiver_Shotgun"
+
+[[part]]
+id = "000C18"
+ammo = "Fallout4.esm|01F66B"
+name = "00APmod_CombatRifle_Receiver_Automatic1_and_AmmoConversion"
+
+[[part]]
+id = "000C19"
+ammo = "Fallout4.esm|04CE87"
+name = "00APmod_CombatRifle_Receiver_AmmoConversion_Automatic"
+
+[[part]]
+id = "000C1E"
+ammo = "Fallout4.esm|01F276"
+name = "00APmod_SubmachineGun_Receiver_Annilhalator"
+
+[[part]]
+id = "000C39"
+ammo = "Fallout4.esm|01F276"
+name = "00APmod_SubmachineGun_Receiver_Marine"
+
+[[part]]
+id = "000C46"
+ammo = "Fallout4.esm|04CE87"
+name = "00APmod_44_Receiver_38Improved"
+
+[[part]]
+id = "000C69"
+ammo = "Fallout4.esm|01F276"
+name = "00APmod_Minigun_BarrelMinigun_SMMG10mm"
+
+[[part]]
+id = "000C90"
+ammo = "Fallout4.esm|01F279"
+name = "00APmod_DoubleBarrelShotgun_Receiver_50Cal"

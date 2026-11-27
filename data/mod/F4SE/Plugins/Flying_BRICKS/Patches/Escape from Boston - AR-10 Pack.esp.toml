@@ -22,3 +22,13 @@ name = "WPN_RSASS"
 id = "014AB5"
 caliber = "762x51"
 name = "WPN_HK417"
+
+[[weapon]]
+id = "000943"
+caliber = "762x51"
+name = "WPN_RSASS"
+
+[[weapon]]
+id = "000944"
+caliber = "762x51"
+name = "WPN_HK417"

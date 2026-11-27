@@ -18,7 +18,17 @@ id = "001F67"
 caliber = "9x19"
 name = "WPNUSPGORDON"
 
+[[weapon]]
+id = "000841"
+caliber = "9x19"
+name = "WPNUSPGORDON"
+
 [[part]]
 id = "001032"
+ammo = "Fallout4.esm|01F66A"
+name = "mod_USP_AmmoConversion_45"
+
+[[part]]
+id = "000866"
 ammo = "Fallout4.esm|01F66A"
 name = "mod_USP_AmmoConversion_45"

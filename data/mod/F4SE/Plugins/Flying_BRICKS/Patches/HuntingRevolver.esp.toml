@@ -17,3 +17,8 @@ name = "HuntingRevolver"
 id = "004521"
 ammo = "DLCCoast.esm|02C8B1"
 name = "HuntingRevolver_Unique"
+
+[[weapon]]
+id = "000820"
+ammo = "DLCCoast.esm|02C8B1"
+name = "HuntingRevolver_Unique"

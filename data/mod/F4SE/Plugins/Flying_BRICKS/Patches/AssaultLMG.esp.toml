@@ -13,6 +13,11 @@ id = "002688"
 caliber = "556x45"
 name = "Linked 5.56 Round"
 
+[[round]]
+id = "00083E"
+caliber = "556x45"
+name = "Linked 5.56 Round"
+
 [[weapon]]
 id = "000F99"
 ammo = "Fallout4.esm|01F278"
@@ -20,5 +25,10 @@ name = "AssaultLMG"
 
 [[part]]
 id = "002689"
+caliber = "556x45"
+name = "mod_AssaultLMG_AmmoCon556Linked"
+
+[[part]]
+id = "0008A2"
 caliber = "556x45"
 name = "mod_AssaultLMG_AmmoCon556Linked"

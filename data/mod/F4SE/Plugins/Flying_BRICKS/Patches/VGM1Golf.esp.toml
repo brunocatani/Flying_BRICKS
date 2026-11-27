@@ -23,6 +23,21 @@ id = "00304F"
 caliber = "65x55swedishmauser"
 name = "6.5 Sakura"
 
+[[round]]
+id = "000872"
+caliber = "3006"
+name = ".30-06"
+
+[[round]]
+id = "000873"
+caliber = "303"
+name = ".303 British"
+
+[[round]]
+id = "000874"
+caliber = "65x55swedishmauser"
+name = "6.5 Sakura"
+
 [[weapon]]
 id = "000F99"
 caliber = "3006"
@@ -45,5 +60,25 @@ name = "[Mag] .30-06 12 Round Mags"
 
 [[part]]
 id = "003007"
+caliber = "65x55swedishmauser"
+name = "[Mag] 6.5 Sakura 16 Round Drums"
+
+[[part]]
+id = "0008FD"
+caliber = "303"
+name = "[Mag] .303 British 8 Round Clips"
+
+[[part]]
+id = "0008FE"
+caliber = "3006"
+name = "[Mag] .30-06 16 Round Drums"
+
+[[part]]
+id = "0008FF"
+caliber = "3006"
+name = "[Mag] .30-06 12 Round Mags"
+
+[[part]]
+id = "000900"
 caliber = "65x55swedishmauser"
 name = "[Mag] 6.5 Sakura 16 Round Drums"

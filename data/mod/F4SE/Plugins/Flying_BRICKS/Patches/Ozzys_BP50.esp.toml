@@ -33,6 +33,31 @@ id = "006DA5"
 caliber = "556x45"
 name = "5.56 Incendiary"
 
+[[round]]
+id = "000889"
+caliber = "556x45"
+name = "5.56 Hollowpoint"
+
+[[round]]
+id = "00088A"
+caliber = "556x45"
+name = "5.56 High Velocity"
+
+[[round]]
+id = "00088B"
+caliber = "556x45"
+name = "5.56 Overpressured +P"
+
+[[round]]
+id = "00088C"
+caliber = "556x45"
+name = "5.56 Incendiary"
+
+[[round]]
+id = "00088D"
+caliber = "556x45"
+name = "5.56 Armor Piercing"
+
 [[weapon]]
 id = "000F9D"
 ammo = "Fallout4.esm|01F278"
@@ -40,6 +65,11 @@ name = "WPNBP50"
 
 [[weapon]]
 id = "007579"
+ammo = "Fallout4.esm|01F278"
+name = "WPNBP50_Cheat"
+
+[[weapon]]
+id = "000888"
 ammo = "Fallout4.esm|01F278"
 name = "WPNBP50_Cheat"
 
@@ -65,5 +95,30 @@ name = "mod_BP50_AmmoType_OP"
 
 [[part]]
 id = "006D9E"
+caliber = "556x45"
+name = "mod_BP50_AmmoType_IN"
+
+[[part]]
+id = "0009D4"
+caliber = "556x45"
+name = "mod_BP50_AmmoType_AP"
+
+[[part]]
+id = "0009D5"
+caliber = "556x45"
+name = "mod_BP50_AmmoType_HP"
+
+[[part]]
+id = "0009D6"
+caliber = "556x45"
+name = "mod_BP50_AmmoType_HV"
+
+[[part]]
+id = "0009D7"
+caliber = "556x45"
+name = "mod_BP50_AmmoType_OP"
+
+[[part]]
+id = "0009D9"
 caliber = "556x45"
 name = "mod_BP50_AmmoType_IN"

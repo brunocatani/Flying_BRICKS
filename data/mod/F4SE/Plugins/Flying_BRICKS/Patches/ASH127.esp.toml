@@ -13,6 +13,11 @@ id = "0035C2"
 caliber = "127x55"
 name = "12.7x55mm Caliber"
 
+[[round]]
+id = "000842"
+caliber = "127x55"
+name = "12.7x55mm Caliber"
+
 [[weapon]]
 id = "000FA8"
 caliber = "127x55"
@@ -23,7 +28,17 @@ id = "0017B5"
 caliber = "127x55"
 name = "ASH127_Unique_Vodyanoy"
 
+[[weapon]]
+id = "000841"
+caliber = "127x55"
+name = "ASH127_Unique_Vodyanoy"
+
 [[part]]
 id = "001F5F"
+ammo = "Fallout4.esm|01F279"
+name = "mod_ASH127_Receiver_DamageCal"
+
+[[part]]
+id = "00089C"
 ammo = "Fallout4.esm|01F279"
 name = "mod_ASH127_Receiver_DamageCal"

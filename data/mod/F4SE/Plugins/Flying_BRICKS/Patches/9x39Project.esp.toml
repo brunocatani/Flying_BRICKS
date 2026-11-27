@@ -13,6 +13,11 @@ id = "002EBD"
 caliber = "9x39"
 name = "9x39 Round"
 
+[[round]]
+id = "000855"
+caliber = "9x39"
+name = "9x39 Round"
+
 [[weapon]]
 id = "000F9B"
 caliber = "9x39"
@@ -20,5 +25,10 @@ name = "WPN9x39VSS"
 
 [[weapon]]
 id = "00267C"
+caliber = "9x39"
+name = "WPN9x39VAL"
+
+[[weapon]]
+id = "000854"
 caliber = "9x39"
 name = "WPN9x39VAL"

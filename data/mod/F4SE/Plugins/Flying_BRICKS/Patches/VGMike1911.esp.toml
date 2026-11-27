@@ -37,3 +37,23 @@ name = "Magazine45ACP18RoundMagsDUPLICATE001"
 id = "008C4A"
 ammo = "Fallout4.esm|04CE87"
 name = "Magazine38RussianShort8RoundMagsDUPLICATE001"
+
+[[part]]
+id = "0008FE"
+ammo = "Fallout4.esm|01F66A"
+name = "Magazine45ACP5RoundFastMagsDUPLICATE001"
+
+[[part]]
+id = "0008FF"
+ammo = "Fallout4.esm|01F276"
+name = "Magazine10MM12RoundMagsDUPLICATE001"
+
+[[part]]
+id = "000900"
+ammo = "Fallout4.esm|01F66A"
+name = "Magazine45ACP18RoundMagsDUPLICATE001"
+
+[[part]]
+id = "000901"
+ammo = "Fallout4.esm|04CE87"
+name = "Magazine38RussianShort8RoundMagsDUPLICATE001"

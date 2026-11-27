@@ -48,6 +48,16 @@ id = "00A879"
 ammo = "Fallout4.esm|01F278"
 name = "01F4NV_ServiceRiflePatriot"
 
+[[weapon]]
+id = "00089C"
+ammo = "Fallout4.esm|01F278"
+name = "01F4NV_ServiceRifle"
+
+[[weapon]]
+id = "00089D"
+ammo = "Fallout4.esm|01F278"
+name = "01F4NV_ServiceRifleMarksman"
+
 [[part]]
 id = "00187E"
 ammo = "Fallout4.esm|01F66B"
@@ -117,3 +127,58 @@ name = "01F4NV_mod_ServiceRifle_LowerReceiver_5mmMetal"
 id = "00979A"
 ammo = "Fallout4.esm|01F66C"
 name = "01F4NV_mod_ServiceRifle_LowerReceiver_5mmBlack"
+
+[[part]]
+id = "000935"
+ammo = "Fallout4.esm|01F66B"
+name = "01F4NV_mod_ServiceRifle_LowerReceiver_308_Standard"
+
+[[part]]
+id = "000936"
+ammo = "Fallout4.esm|01F66B"
+name = "01F4NV_mod_ServiceRifle_LowerReceiver_308_Metal"
+
+[[part]]
+id = "000937"
+ammo = "Fallout4.esm|01F276"
+name = "01F4NV_mod_ServiceRifle_LowerReceiver_40_Standard"
+
+[[part]]
+id = "000938"
+ammo = "Fallout4.esm|01F276"
+name = "01F4NV_mod_ServiceRifle_LowerReceiver_40_Metal"
+
+[[part]]
+id = "000993"
+caliber = "9x19"
+name = "01F4NV_mod_ServiceRifle_LowerReceiver_9mm_Standard"
+
+[[part]]
+id = "000996"
+ammo = "DLCNukaWorld.esm|037897"
+name = "01F4NV_mod_ServiceRifle_LowerReceiver_762_Metal"
+
+[[part]]
+id = "000997"
+caliber = "9x19"
+name = "01F4NV_mod_ServiceRifle_LowerReceiver_9mm_Metal"
+
+[[part]]
+id = "00099A"
+ammo = "DLCNukaWorld.esm|037897"
+name = "01F4NV_mod_ServiceRifle_LowerReceiver_762_Standard"
+
+[[part]]
+id = "0009A3"
+caliber = "127x55"
+name = "01F4NV_mod_ServiceRifle_LowerReceiver_Survivalist"
+
+[[part]]
+id = "0009A4"
+caliber = "223"
+name = "01F4NV_mod_ServiceRifle_LowerReceiver_5mmStandard"
+
+[[part]]
+id = "0009A5"
+caliber = "223"
+name = "01F4NV_mod_ServiceRifle_LowerReceiver_5mmMetal"

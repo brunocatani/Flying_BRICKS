@@ -77,3 +77,8 @@ name = "Wana_FNFAL_Auto"
 id = "00624C"
 caliber = "762x51"
 name = "Wana_FNFAL_Sniper"
+
+[[damage]]
+id = "004BA7"
+damage = 50
+name = "Wana_FNFAL_BananaSplit"

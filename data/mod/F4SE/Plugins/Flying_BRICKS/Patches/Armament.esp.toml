@@ -212,3 +212,23 @@ name = "[AmmoCaliber] 7.62x25mm Tokarev Round"
 id = "000814"
 caliber = "277sig"
 name = "[AmmoCaliber] .277 Sig Fury Round"
+
+[[part]]
+id = "000895"
+caliber = "68spc"
+name = "5.56x45_6.8"
+
+[[part]]
+id = "000896"
+caliber = "762x51"
+name = "308_762x51"
+
+[[part]]
+id = "003BDD"
+caliber = "68spc"
+name = "5.56x45_6.8"
+
+[[part]]
+id = "003BDE"
+caliber = "762x51"
+name = "308_762x51"

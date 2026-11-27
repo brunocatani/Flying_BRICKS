@@ -172,3 +172,13 @@ name = ".357 Round"
 id = "000FCA"
 caliber = "4440"
 name = ".44-40 Round"
+
+[[energy]]
+id = "000FA8"
+family = "laser"
+name = "Electron Charge Pack"
+
+[[energy]]
+id = "000FD3"
+family = "laser"
+name = "Energy Cell"

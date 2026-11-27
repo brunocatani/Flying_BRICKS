@@ -17,3 +17,23 @@ name = "AmmoShotgunShellMoU (Sticky Slug)"
 id = "0A0E4D"
 damage = 4
 name = "BroadsiderChumMoU"
+
+[[damage]]
+id = "0BE76A"
+damage = 100
+name = "RailwayRifleMoU"
+
+[[damage]]
+id = "0F5580"
+damage = 150
+name = "DLC03_HarpoonGunMoU"
+
+[[damage]]
+id = "168A62"
+damage = 110
+name = "GaussRifleMoU"
+
+[[damage]]
+id = "1D7B10"
+damage = 110
+name = "GaussRifleMoU2"

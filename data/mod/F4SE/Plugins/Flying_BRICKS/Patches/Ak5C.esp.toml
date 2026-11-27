@@ -22,3 +22,18 @@ name = "Ak5C_Christmas"
 id = "00471D"
 ammo = "Fallout4.esm|01F278"
 name = "Ak5C_BlueTape"
+
+[[damage]]
+id = "000F99"
+damage = 33
+name = "Ak5C"
+
+[[damage]]
+id = "0037D8"
+damage = 33
+name = "Ak5C_Christmas"
+
+[[damage]]
+id = "00471D"
+damage = 33
+name = "Ak5C_BlueTape"

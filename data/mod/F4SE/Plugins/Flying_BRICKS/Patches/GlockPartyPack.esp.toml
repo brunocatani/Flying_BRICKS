@@ -57,3 +57,8 @@ name = "mod_G18_AmmoType_38"
 id = "000396"
 caliber = "22lr"
 name = "mod_G18_AmmoType_22"
+
+[[damage]]
+id = "000030"
+damage = 16
+name = "GlockBling"

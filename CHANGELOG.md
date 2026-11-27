@@ -2,7 +2,23 @@
 
 ## Unreleased
 
+### Added
+
+- Energy cells of Munitions, the Van Graff pack, the recharger weapons, Unique
+  Uniques, the T6M laser cannon, the Fens Sheriff's Department and ExpandED-E
+  take the energy model, so their lasers and plasma guns no longer deal the
+  game's flat damage.
+- The Creation Club sub-machine gun's 12.7mm round is ours.
+
 ### Fixed
+
+- Armament's 7.62x51mm kit sets 7.62x51 and its 6.8mm kit 6.8 SPC; both had
+  left the gun on 5.56.
+- Guns Armament leaves without damage get it back: the Creation Club gyrojet
+  revolvers, BFG and scavenger syringer, More Uniques' gauss, railway and
+  harpoon guns, the Damn Apocalypse, Underground Hideout and America Rising 2
+  copies of such guns, the Capital Wasteland Rock-It Launcher, and guns whose
+  part loads nails, caps, bananas or special shells.
 
 - Patch files cover compacted, ESL-flagged copies of 98 weapon plugins, whose
   guns, caliber parts and own rounds have other form IDs than the copies the

@@ -147,3 +147,13 @@ name = "mod_M1014_Ammo_Slug"
 id = "0008E0"
 caliber = "12ga"
 name = "mod_M1014_Ammo_Incendiary"
+
+[[damage]]
+id = "000849"
+damage = 70
+name = "M1014"
+
+[[damage]]
+id = "006337"
+damage = 70
+name = "M1014"

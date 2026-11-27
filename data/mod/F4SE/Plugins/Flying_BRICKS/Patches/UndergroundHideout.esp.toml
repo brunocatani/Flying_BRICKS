@@ -1,0 +1,34 @@
+# Flying BRICKS patch for UndergroundHideout.esp. It applies only when that plugin is loaded.
+# The file is named after the plugin. Flying BRICKS reads it after RobCo Patcher, so these rows win.
+# To change a row, edit it, or put a file of the same name in a mod that loads later. No rebuild is needed.
+#
+# [[weapon]] sets a gun's round and [[part]] sets an object mod's round:
+#   id = the form's hex ID, then caliber = one of our caliber IDs, or ammo = "Plugin.esp|ID" for an exact record.
+# [[round]] replaces another mod's round with ours everywhere: id, caliber.
+# [[damage]] gives a gun its base damage back if another mod set it to 0: id, damage.
+# name is only a label.
+
+[[damage]]
+id = "019EF1"
+damage = 33
+name = "bLk_Static_Weapon_Broadsider"
+
+[[damage]]
+id = "019EFC"
+damage = 110
+name = "bLk_Static_Weapon_GaussRifle"
+
+[[damage]]
+id = "019EFE"
+damage = 40
+name = "bLk_Static_Weapon_JunkJet"
+
+[[damage]]
+id = "019F0D"
+damage = 100
+name = "bLk_Static_Weapon_RailwayRifle"
+
+[[damage]]
+id = "022F5D"
+damage = 150
+name = "bLk_Static_Weapon_HarpoonGun"

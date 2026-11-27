@@ -33,6 +33,16 @@ id = "003607"
 ammo = "Fallout4.esm|01F66B"
 name = "mod_LeeEnfield_Ammo_308"
 
+[[damage]]
+id = "000F99"
+damage = 45
+name = "LeeEnfield"
+
+[[damage]]
+id = "007365"
+damage = 45
+name = "LeeEnfield_Special"
+
 [[default]]
 id = "000F99"
 from = "LeeEnfieldNo4MkI.esp|003607"

@@ -67,3 +67,8 @@ name = "Protectron02RightArmFlamer"
 id = "232261"
 damage = 33
 name = "MinFlareWeapon"
+
+[[damage]]
+id = "24A3B1"
+damage = 1110
+name = "VRWorkshopShared_GaussRifle_NonPlayable"

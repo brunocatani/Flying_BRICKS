@@ -217,3 +217,33 @@ name = "mod_DiaMini14_AmmoType_556"
 id = "00096A"
 ammo = "Fallout4.esm|01F66C"
 name = "mod_DiaMini14_AmmoType_5mm"
+
+[[damage]]
+id = "0001B8"
+damage = 33
+name = "DiaAUG"
+
+[[damage]]
+id = "0002FC"
+damage = 33
+name = "DiaAUGRailroad"
+
+[[damage]]
+id = "00040D"
+damage = 33
+name = "DiaAUGRailroadUnique"
+
+[[damage]]
+id = "0004A0"
+damage = 21
+name = "DiaP90"
+
+[[damage]]
+id = "000571"
+damage = 21
+name = "DiaP90Stargate"
+
+[[damage]]
+id = "00057B"
+damage = 21
+name = "DiaP90Raider"

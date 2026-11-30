@@ -6,6 +6,7 @@
 #include "DamagePolicy.h"
 #include "Energy.h"
 #include "HitLabels.h"
+#include "ScissorsLink.h"
 #include "Melee.h"
 #include "Presets.h"
 #include "Terminal.h"
@@ -710,20 +711,32 @@ namespace flying_bricks::hooks
             if (outcome.armorLevel == terminal::kPlateLevel && hit->damageLimb.underlying() == kNoLimb) {
                 hit->damageLimb = static_cast<RE::BGSBodyPartDefs::LIMB_ENUM>(kTorsoLimb);
             }
+            // What the hit dealt by its own force, when the kill below raises its number; negative otherwise.
+            float ownDamage = -1.0F;
             if (outcome.instantKill && !damage_policy::isPrediction(hit->flags.underlying())) {
-                // Current health plus one, not a large constant: SCISSORS sizes shot impacts by hit damage.
+                // Current health plus one, not a large constant: a SCISSORS that hears no note (scissors_link)
+                // sizes shot impacts by hit damage.
                 if (const auto target = hit->target.get()) {
                     const auto* values = RE::ActorValue::GetSingleton();
                     const float health = values && values->health ? target->GetActorValue(*values->health) : 0.0F;
-                    hit->healthDamage = std::max(hit->healthDamage, health + 1.0F);
+                    if (health + 1.0F > hit->healthDamage) {
+                        ownDamage = hit->healthDamage;
+                        hit->healthDamage = health + 1.0F;
+                    }
                 }
             }
             // Actor hit processing (0xE5293B) skips the hit's reaction when health and limb damage are both zero,
             // and calls the impact handler (0xE54362, which plays the material's effect, decal and sound) only above
             // zero. A round the armor fully held still struck, so it keeps a token number: 1000 such hits cost 1 health.
             constexpr float kImpactOnlyDamage = 0.001F;
+            bool held = false;
             if (hit->healthDamage < kImpactOnlyDamage && !damage_policy::isPrediction(hit->flags.underlying())) {
                 hit->healthDamage = kImpactOnlyDamage;
+                held = true;
+            }
+            // Neither number says how hard the round struck: SCISSORS is told what the hit was.
+            if (held || ownDamage >= 0.0F) {
+                scissors_link::note(*hit, held, ownDamage);
             }
             reportHit(*hit, true, s_incomingDamage, outcome);
         }

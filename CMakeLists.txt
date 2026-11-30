@@ -23,15 +23,21 @@ if(NOT EXISTS "${RPSUI_INCLUDE_DIR}/RPS_UI_Framework/WorldDraw.h")
   message(FATAL_ERROR "Provider header not found: ${RPSUI_INCLUDE_DIR}/RPS_UI_Framework/WorldDraw.h. Set RPSUI_INCLUDE_DIR.")
 endif()
 
+# SCISSORS' public headers: its Hits interface is told what a held or lethal hit really was.
+set(SCISSORS_INCLUDE_DIR "" CACHE PATH "SCISSORS public include directory")
+if(NOT EXISTS "${SCISSORS_INCLUDE_DIR}/SCISSORS/Hits.h")
+  message(FATAL_ERROR "Provider header not found: ${SCISSORS_INCLUDE_DIR}/SCISSORS/Hits.h. Set SCISSORS_INCLUDE_DIR.")
+endif()
+
 add_library(Flying_BRICKS SHARED
-  src/Plugin.cpp src/AmmoTable.cpp src/Compatibility.cpp src/Energy.cpp src/HitLabels.cpp src/Hooks.cpp src/Melee.cpp src/PatchFiles.cpp src/Presets.cpp src/Settings.cpp src/Terminal.cpp
+  src/Plugin.cpp src/AmmoTable.cpp src/Compatibility.cpp src/Energy.cpp src/HitLabels.cpp src/Hooks.cpp src/Melee.cpp src/PatchFiles.cpp src/Presets.cpp src/ScissorsLink.cpp src/Settings.cpp src/Terminal.cpp
   "${CMAKE_CURRENT_BINARY_DIR}/version.rc")
 # vcpkg's port installs no CMake package for toml++. The DLL compiles its declarations
 # only and links the one implementation RPS::Settings compiles (src/Settings/TomlImpl.cpp
 # in RPS Framework), so both use toml++'s default configuration; a second, header-only
 # copy clashes with it at link time (LNK2005).
 find_path(TOMLPLUSPLUS_INCLUDE_DIR "toml++/toml.hpp" REQUIRED)
-target_include_directories(Flying_BRICKS PRIVATE "${RPSUI_INCLUDE_DIR}")
+target_include_directories(Flying_BRICKS PRIVATE "${RPSUI_INCLUDE_DIR}" "${SCISSORS_INCLUDE_DIR}")
 target_compile_features(Flying_BRICKS PRIVATE cxx_std_23)
 target_compile_definitions(Flying_BRICKS PRIVATE WIN32_LEAN_AND_MEAN NOMINMAX NOMMNOSOUND UNICODE _UNICODE TOML_HEADER_ONLY=0)
 target_compile_options(Flying_BRICKS PRIVATE /W4 /wd4715 /utf-8 /Zi /permissive-)

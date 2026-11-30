@@ -56,13 +56,14 @@ cmake --build build-fast --config Release --target build_tests
 ctest --test-dir build-fast -C Release --output-on-failure
 ```
 
-Requires Visual Studio 2022 (v143), CMake 4.2+, vcpkg with `VCPKG_ROOT`, CommonLibF4VR, RPS UI Framework's public headers (`RPSUI_INCLUDE_DIR`) and RPS Framework built with its `custom-fast` preset (`RPSFramework_DIR`). Copy `CMakeUserPresets.json.template` to `CMakeUserPresets.json` and set `COPY_PLUGIN_BASE_PATH`: the build copies the DLL, the patch files and the RobCo Patcher file to `F4SE/Plugins` and the ESP to the root of that mod folder.
+Requires Visual Studio 2022 (v143), CMake 4.2+, vcpkg with `VCPKG_ROOT`, CommonLibF4VR, RPS UI Framework's public headers (`RPSUI_INCLUDE_DIR`), SCISSORS' public headers (`SCISSORS_INCLUDE_DIR`) and RPS Framework built with its `custom-fast` preset (`RPSFramework_DIR`). Copy `CMakeUserPresets.json.template` to `CMakeUserPresets.json` and set `COPY_PLUGIN_BASE_PATH`: the build copies the DLL, the patch files and the RobCo Patcher file to `F4SE/Plugins` and the ESP to the root of that mod folder.
 
 ## Runtime files
 
 - DLL and F4SE registration `Flying_BRICKS`; log `Documents/My Games/Fallout4VR/F4SE/Flying_BRICKS.log`.
 - Settings `Documents/My Games/Fallout4VR/Mods_Config/Flying_BRICKS/Flying_BRICKS.toml`, read once at startup through RPS Framework's settings store: `[General] DamageModel`, `Force`, `PlayerHeadshotInstantKill`; `[Debug] HitLabels`, `HitTrace`. The first start migrates `Flying_BRICKS.ini` and deletes it. The mod has no wheel section.
 - RPS UI Framework is optional at runtime and only draws the hit labels.
+- SCISSORS is optional at runtime. When it is loaded, `src/ScissorsLink.cpp` binds its Hits interface (major 2) and the limb multiplier hook sends a note for every hit whose damage number it replaced: the token of a round the armor held, and the health-plus-one of an instant kill. Any new place that overwrites a hit's health damage sends its note too.
 
 ## Compatibility
 

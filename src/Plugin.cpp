@@ -4,6 +4,7 @@
 #include "Compatibility.h"
 #include "Energy.h"
 #include "HitLabels.h"
+#include "ScissorsLink.h"
 #include "Hooks.h"
 #include "Melee.h"
 #include "PatchFiles.h"
@@ -99,6 +100,7 @@ namespace
 
         // Settings and presets go live before the first patch, so no shot sees a half-applied state.
         hit_labels::connect();
+        scissors_link::connect();
         applySettings();
         if (!hooks::install()) {
             spdlog::critical("Hook installation failed; see the error above");

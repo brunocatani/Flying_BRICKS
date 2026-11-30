@@ -4,6 +4,9 @@
 
 ### Added
 
+- With SCISSORS: a round your target's armor held leaves no wound, and a
+  lethal head shot's wound and push match the round instead of the health it
+  took.
 - Energy cells of Munitions, the Van Graff pack, the recharger weapons, Unique
   Uniques, the T6M laser cannon, the Fens Sheriff's Department and ExpandED-E
   take the energy model, so their lasers and plasma guns no longer deal the

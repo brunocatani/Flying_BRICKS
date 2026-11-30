@@ -78,7 +78,9 @@ The research behind the numbers, with sources, and the full tables:
   [Patch files](docs/PatchFiles.md). A weapon on a round Flying BRICKS
   does not own (spikes, 2mm, nails, arrows) keeps its own damage.
 - **SCISSORS** uses Flying BRICKS' per-caliber forces for the push a bullet
-  gives a struck body, and its physical melee scale multiplies blows.
+  gives a struck body, and its physical melee scale multiplies blows. Flying
+  BRICKS tells it when armor held a round (no wound) and what a lethal hit
+  dealt by its own force.
 
 ## Settings
 
@@ -102,7 +104,7 @@ The log is `Documents\My Games\Fallout4VR\F4SE\Flying_BRICKS.log`.
 
 Requires Windows x64, Visual Studio 2022 with the v143 C++ toolset, CMake 4.2 or
 newer, vcpkg with `VCPKG_ROOT` set, CommonLibF4VR, RPS UI Framework's public
-headers (`RPSUI_INCLUDE_DIR`) and RPS Framework built with its `custom-fast`
+headers (`RPSUI_INCLUDE_DIR`), SCISSORS' public headers (`SCISSORS_INCLUDE_DIR`) and RPS Framework built with its `custom-fast`
 preset (`RPSFramework_DIR`). Copy `CMakeUserPresets.json.template` to
 `CMakeUserPresets.json` and set `COPY_PLUGIN_BASE_PATH` to your mod folder.
 

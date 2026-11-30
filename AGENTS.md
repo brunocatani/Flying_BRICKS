@@ -63,7 +63,7 @@ Requires Visual Studio 2022 (v143), CMake 4.2+, vcpkg with `VCPKG_ROOT`, CommonL
 - DLL and F4SE registration `Flying_BRICKS`; log `Documents/My Games/Fallout4VR/F4SE/Flying_BRICKS.log`.
 - Settings `Documents/My Games/Fallout4VR/Mods_Config/Flying_BRICKS/Flying_BRICKS.toml`, read once at startup through RPS Framework's settings store: `[General] DamageModel`, `Force`, `PlayerHeadshotInstantKill`; `[Debug] HitLabels`, `HitTrace`. The first start migrates `Flying_BRICKS.ini` and deletes it. The mod has no wheel section.
 - RPS UI Framework is optional at runtime and only draws the hit labels.
-- SCISSORS is optional at runtime. When it is loaded, `src/ScissorsLink.cpp` binds its Hits interface (major 2) and the limb multiplier hook sends a note for every hit whose damage number it replaced: the token of a round the armor held, and the health-plus-one of an instant kill. Any new place that overwrites a hit's health damage sends its note too.
+- SCISSORS is optional at runtime. When it is loaded, `src/ScissorsLink.cpp` binds its Hits interface (major 1) and the limb multiplier hook sends a note for every hit whose damage number it replaced: the token of a round the armor held, and the health-plus-one of an instant kill. Any new place that overwrites a hit's health damage sends its note too.
 
 ## Compatibility
 
